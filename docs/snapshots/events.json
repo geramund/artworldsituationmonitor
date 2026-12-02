@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T00:37:41.033Z",
+  "generated_at": "2026-12-02T09:44:18.948Z",
   "window_days": 90,
   "events": [
     {
@@ -11179,6 +11179,125 @@
       "article_id": null,
       "payload": {
         "title": "Wizards Light"
+      }
+    },
+    {
+      "id": "evt-mx5y08d2-1",
+      "ts": "2026-12-02T09:44:18.948Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "closes": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mx5y08d2-2",
+      "ts": "2026-12-02T09:44:18.948Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mx5y08d2-3",
+      "ts": "2026-12-02T09:44:18.948Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "canada",
+      "exhibition_id": "ex-canada-85210cef9b",
+      "article_id": null,
+      "payload": {
+        "title": "Art Basel Miami Beach",
+        "closes": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mx5y08d2-4",
+      "ts": "2026-12-02T09:44:18.948Z",
+      "type": "ANNOUNCED",
+      "venue_id": "entrance",
+      "exhibition_id": "ex-entrance-12aaed5738",
+      "article_id": null,
+      "payload": {
+        "title": "Ethan Means"
+      }
+    },
+    {
+      "id": "evt-mx5y08d2-5",
+      "ts": "2026-12-02T09:44:18.948Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-mx5y08d2-6",
+      "ts": "2026-12-02T09:44:18.948Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-mx5y08d2-7",
+      "ts": "2026-12-02T09:44:18.948Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-mx5y08d2-8",
+      "ts": "2026-12-02T09:44:18.948Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-mx5y08d2-11",
+      "ts": "2026-12-02T09:44:18.948Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-mx5y08d2-13",
+      "ts": "2026-12-02T09:44:18.948Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "yancey-richardson",
+      "exhibition_id": "ex-yancey-richardson-8cf172b540",
+      "article_id": null,
+      "payload": {
+        "title": "Art Basel Miami Beach 2026",
+        "closes": "2026-12-06"
       }
     }
   ]
