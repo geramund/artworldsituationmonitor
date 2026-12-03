@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-02T09:44:18.948Z",
+  "generated_at": "2026-12-03T14:06:20.275Z",
   "window_days": 90,
   "events": [
     {
@@ -11298,6 +11298,134 @@
       "payload": {
         "title": "Art Basel Miami Beach 2026",
         "closes": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mx7mw4zi-1",
+      "ts": "2026-12-03T14:06:20.275Z",
+      "type": "ANNOUNCED",
+      "venue_id": "15-orient",
+      "exhibition_id": "ex-15-orient-cba9b87a07",
+      "article_id": null,
+      "payload": {
+        "title": "Doppelagent"
+      }
+    },
+    {
+      "id": "evt-mx7mw4zi-2",
+      "ts": "2026-12-03T14:06:20.275Z",
+      "type": "OPENED",
+      "venue_id": "amos-eno",
+      "exhibition_id": "ex-amos-eno-b8197a498c",
+      "article_id": null,
+      "payload": {
+        "title": "Material / Immaterial"
+      }
+    },
+    {
+      "id": "evt-mx7mw4zi-3",
+      "ts": "2026-12-03T14:06:20.275Z",
+      "type": "OPENED",
+      "venue_id": "amos-eno",
+      "exhibition_id": "ex-amos-eno-8b373c182c",
+      "article_id": null,
+      "payload": {
+        "title": "Systems of Being"
+      }
+    },
+    {
+      "id": "evt-mx7mw4zi-4",
+      "ts": "2026-12-03T14:06:20.275Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "closes": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mx7mw4zi-5",
+      "ts": "2026-12-03T14:06:20.275Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mx7mw4zi-6",
+      "ts": "2026-12-03T14:06:20.275Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-mx7mw4zi-7",
+      "ts": "2026-12-03T14:06:20.275Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-mx7mw4zi-8",
+      "ts": "2026-12-03T14:06:20.275Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-mx7mw4zi-9",
+      "ts": "2026-12-03T14:06:20.275Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-mx7mw4zi-12",
+      "ts": "2026-12-03T14:06:20.275Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-mx7mw4zi-14",
+      "ts": "2026-12-03T14:06:20.275Z",
+      "type": "ANNOUNCED",
+      "venue_id": "new-museum",
+      "exhibition_id": "ex-new-museum-201f8bbd7d",
+      "article_id": null,
+      "payload": {
+        "title": "Paul McCarthy—Holiday Window"
       }
     }
   ]
