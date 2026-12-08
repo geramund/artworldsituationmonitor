@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-06T19:39:31.673Z",
+  "generated_at": "2026-12-08T00:57:41.630Z",
   "window_days": 90,
   "events": [
     {
@@ -11790,6 +11790,156 @@
       "article_id": null,
       "payload": {
         "title": "Art Basel Miami Beach 2026"
+      }
+    },
+    {
+      "id": "evt-mxdzt8wx-1",
+      "ts": "2026-12-08T00:57:41.630Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mxdzt8wx-2",
+      "ts": "2026-12-08T00:57:41.630Z",
+      "type": "ANNOUNCED",
+      "venue_id": "gallery-henoch",
+      "exhibition_id": "ex-gallery-henoch-44ac241991",
+      "article_id": null,
+      "payload": {
+        "title": "Structures"
+      }
+    },
+    {
+      "id": "evt-mxdzt8wx-3",
+      "ts": "2026-12-08T00:57:41.630Z",
+      "type": "ANNOUNCED",
+      "venue_id": "gallery-henoch",
+      "exhibition_id": "ex-gallery-henoch-05fb0f913a",
+      "article_id": null,
+      "payload": {
+        "title": "Contemplative Landscapes"
+      }
+    },
+    {
+      "id": "evt-mxdzt8wx-4",
+      "ts": "2026-12-08T00:57:41.630Z",
+      "type": "ANNOUNCED",
+      "venue_id": "gallery-henoch",
+      "exhibition_id": "ex-gallery-henoch-826db17c8e",
+      "article_id": null,
+      "payload": {
+        "title": "Through the Female Gaze"
+      }
+    },
+    {
+      "id": "evt-mxdzt8wx-5",
+      "ts": "2026-12-08T00:57:41.630Z",
+      "type": "ANNOUNCED",
+      "venue_id": "gallery-henoch",
+      "exhibition_id": "ex-gallery-henoch-d1d70cf325",
+      "article_id": null,
+      "payload": {
+        "title": "Reflections and Refractions"
+      }
+    },
+    {
+      "id": "evt-mxdzt8wx-6",
+      "ts": "2026-12-08T00:57:41.630Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-mxdzt8wx-7",
+      "ts": "2026-12-08T00:57:41.630Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-mxdzt8wx-8",
+      "ts": "2026-12-08T00:57:41.630Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-mxdzt8wx-9",
+      "ts": "2026-12-08T00:57:41.630Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-mxdzt8wy-12",
+      "ts": "2026-12-08T00:57:41.630Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-mxdzt8wy-14",
+      "ts": "2026-12-08T00:57:41.630Z",
+      "type": "DOCUMENTATION_POSTED",
+      "venue_id": "nicelle-beauchene",
+      "exhibition_id": "ex-nicelle-beauchene-77ce7f4f8d",
+      "article_id": null,
+      "payload": {
+        "title": "Wizard’s Light",
+        "count": 1
+      }
+    },
+    {
+      "id": "evt-mxdzt8wy-15",
+      "ts": "2026-12-08T00:57:41.630Z",
+      "type": "ANNOUNCED",
+      "venue_id": "nicelle-beauchene",
+      "exhibition_id": "ex-nicelle-beauchene-2e121a7319",
+      "article_id": null,
+      "payload": {
+        "title": "Blue State"
+      }
+    },
+    {
+      "id": "evt-mxdzt8wy-16",
+      "ts": "2026-12-08T00:57:41.630Z",
+      "type": "VENUE_DARK",
+      "venue_id": "smack-mellon",
+      "exhibition_id": null,
+      "article_id": null,
+      "payload": {
+        "name": "Smack Mellon"
       }
     }
   ]

@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-06T19:39:31.673Z",
+  "generated_at": "2026-12-08T00:57:41.630Z",
   "city": "nyc",
   "coverage": {
-    "live": 103,
-    "stale": 5,
-    "dark": 41,
+    "live": 105,
+    "stale": 4,
+    "dark": 42,
     "blocked": 0,
     "no_adapter": 0
   },
@@ -41,8 +41,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -81,8 +81,8 @@
       "cadence": "weekly",
       "hours": "By appointment during the move; TBD once Chelsea space opens",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -114,8 +114,8 @@
       "cadence": "weekly",
       "hours": "Tue–Sat 10–6 (per David Zwirner house hours; this location showed as closed with no current show on 2026-08-17)",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -147,8 +147,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -180,8 +180,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -222,8 +222,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 3,
         "consecutive_failures": 0,
         "status": "ok"
@@ -255,8 +255,8 @@
       "cadence": "weekly",
       "hours": "unknown (gallery closed)",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -288,8 +288,8 @@
       "cadence": "weekly",
       "hours": "Tue–Fri 10:30–6",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -333,8 +333,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 2,
         "consecutive_failures": 0,
         "status": "ok"
@@ -366,8 +366,8 @@
       "cadence": "weekly",
       "hours": "Mon–Fri 10–6",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -405,8 +405,8 @@
       "cadence": "weekly",
       "hours": "not published on site as of 2026-08-17; call ahead (212-741-8849)",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -438,8 +438,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -471,8 +471,8 @@
       "cadence": "daily",
       "hours": "Wed–Sat 12–6pm",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -504,8 +504,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -537,8 +537,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -576,8 +576,8 @@
       "cadence": "weekly",
       "hours": "Thu–Sun, 11am–6pm",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -627,8 +627,8 @@
       "cadence": "weekly",
       "hours": "Tue–Sat 10–6 & by appointment",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 6,
         "consecutive_failures": 0,
         "status": "ok"
@@ -668,10 +668,10 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
         "last_success": "2026-11-02T21:01:31.341Z",
         "record_count": 2,
-        "consecutive_failures": 29,
+        "consecutive_failures": 30,
         "status": "stale"
       },
       "notes": "Joined NYC's Cultural Institutions Group Sept 2025.\n\nAdded 2026-08-18 as part of a Brooklyn/Queens/artist-run/Chelsea-Soho-UES expansion pass. Verified real and currently operating via the venue's own website (title/existence check) at add time; NOT yet given the deep multi-source cross-referencing the original Tribeca/LES seed set received — treat current-exhibition data as unverified until a crawl or closer look confirms it. Platform fingerprinting and adapter work not yet done; starts on manual.\n\nFingerprint (2026-08-18): wordpress — wp-content path in HTML, /wp-json/ unreachable.\n\nAdapter (2026-10-07): manual -> html. WordPress theme cards on /exhibitions, dates as MM.DD.YY ranges."
@@ -701,8 +701,8 @@
       "cadence": "weekly",
       "hours": "Closed for summer vacation (reopens September); normally Tue–Sat",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -734,8 +734,8 @@
       "cadence": "weekly",
       "hours": "Tue–Sat 11–6",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -767,8 +767,8 @@
       "cadence": "weekly",
       "hours": "Wed–Sun 11am–6pm (Thu until 10pm), closed Mon–Tue; first Saturday of the month 11am–11pm",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 2,
         "consecutive_failures": 0,
         "status": "ok"
@@ -800,8 +800,8 @@
       "cadence": "weekly",
       "hours": "By appointment only (per site, 2026-08-17)",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -839,9 +839,9 @@
       "cadence": "weekly",
       "hours": "Tue–Sat 10–6",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
-        "record_count": 3,
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
+        "record_count": 2,
         "consecutive_failures": 0,
         "status": "ok"
       },
@@ -872,8 +872,8 @@
       "cadence": "weekly",
       "hours": "Tue–Sat 11–6",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -916,8 +916,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -955,8 +955,8 @@
       "cadence": "weekly",
       "hours": "Mon–Fri 12–5pm (summer hours)",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 3,
         "consecutive_failures": 0,
         "status": "ok"
@@ -996,8 +996,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1037,10 +1037,10 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
         "last_success": "2026-11-17T20:13:10.023Z",
         "record_count": 1,
-        "consecutive_failures": 16,
+        "consecutive_failures": 17,
         "status": "stale"
       },
       "notes": "Added 2026-08-18 as part of a Brooklyn/Queens/artist-run/Chelsea-Soho-UES expansion pass. Verified real and currently operating via the venue's own website (title/existence check) at add time; NOT yet given the deep multi-source cross-referencing the original Tribeca/LES seed set received — treat current-exhibition data as unverified until a crawl or closer look confirms it. Platform fingerprinting and adapter work not yet done; starts on manual.\n\nFingerprint (2026-08-18): sanity — cdn.sanity.io reference in HTML.\n\nAdapter (2026-10-07): manual -> jsonld. schema.org ExhibitionEvent JSON-LD on /exhibitions, filtered to the 19th/20th Street spaces (Tribeca = 52 Walker, a separate venue)."
@@ -1070,8 +1070,8 @@
       "cadence": "weekly",
       "hours": "Tue–Sat 12–6pm",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1103,8 +1103,8 @@
       "cadence": "weekly",
       "hours": "Wed–Sat 12–6pm, closed Sun–Tue",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1140,8 +1140,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1180,10 +1180,10 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
         "last_success": "2026-11-03T18:47:46.623Z",
         "record_count": 1,
-        "consecutive_failures": 28,
+        "consecutive_failures": 29,
         "status": "stale"
       },
       "notes": "Added 2026-08-18 as part of a Brooklyn/Queens/artist-run/Chelsea-Soho-UES expansion pass. Verified real and currently operating via the venue's own website (title/existence check) at add time; NOT yet given the deep multi-source cross-referencing the original Tribeca/LES seed set received — treat current-exhibition data as unverified until a crawl or closer look confirms it. Platform fingerprinting and adapter work not yet done; starts on manual.\n\nFingerprint (2026-08-18): sitemap — no known platform signature matched.\n\nAdapter (2026-10-07): manual -> html. Nuxt site, server-rendered /exhibitions: one section.exhibit_module per show, <time> range in h3."
@@ -1209,8 +1209,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1253,8 +1253,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1275,8 +1275,8 @@
       "cadence": "weekly",
       "hours": "",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1321,8 +1321,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1358,8 +1358,8 @@
       "cadence": "daily",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1391,8 +1391,8 @@
       "cadence": "weekly",
       "hours": "N/A — gallery program ended",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1424,8 +1424,8 @@
       "cadence": "weekly",
       "hours": "Mon, Wed–Sun 10:30am–5:30pm, closed Tue",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1457,8 +1457,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 2,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1502,8 +1502,8 @@
       "cadence": "weekly",
       "hours": "Tue–Sat, 10am–6pm",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1542,8 +1542,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1575,11 +1575,11 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-04T20:04:05.835Z",
-        "record_count": 2,
-        "consecutive_failures": 1,
-        "status": "suspect"
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
+        "record_count": 4,
+        "consecutive_failures": 0,
+        "status": "ok"
       },
       "notes": "Added 2026-08-18 as part of a Brooklyn/Queens/artist-run/Chelsea-Soho-UES expansion pass. Verified real and currently operating via the venue's own website (title/existence check) at add time; NOT yet given the deep multi-source cross-referencing the original Tribeca/LES seed set received — treat current-exhibition data as unverified until a crawl or closer look confirms it. Platform fingerprinting and adapter work not yet done; starts on manual.\n\nFingerprint (2026-08-18): artlogic — artlogic.net reference in HTML."
     },
@@ -1604,8 +1604,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — by appointment, verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1642,8 +1642,8 @@
       "cadence": "weekly",
       "hours": "Daily 10:30am–5:30pm; pay-what-you-wish Mon & Sat 4–5:30pm",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 6,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1675,8 +1675,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1708,8 +1708,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1741,8 +1741,8 @@
       "cadence": "weekly",
       "hours": "Tue–Sat 11–6 (summer hours: Mon–Fri 11–6)",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1774,8 +1774,8 @@
       "cadence": "weekly",
       "hours": "Mon, Wed, Fri–Sun 10:30am–6:30pm; Thu 10:30am–8pm; closed Tue",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 2,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1817,8 +1817,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1850,8 +1850,8 @@
       "cadence": "weekly",
       "hours": "Mon–Fri 10am–6pm (hours not fully confirmed from site)",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1887,8 +1887,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 2,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1926,8 +1926,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -1959,8 +1959,8 @@
       "cadence": "weekly",
       "hours": "Wed–Sat 12–6pm & by appointment",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2003,8 +2003,8 @@
       "cadence": "weekly",
       "hours": "Sat–Sun, 12–6pm, and by appointment",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 2,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2036,8 +2036,8 @@
       "cadence": "weekly",
       "hours": "unknown; not listed on exhibitions page",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2079,8 +2079,8 @@
       "cadence": "weekly",
       "hours": "Mon–Fri 10–6",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2119,8 +2119,8 @@
       "cadence": "weekly",
       "hours": "Tue–Sat, 12–6pm",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2158,8 +2158,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2199,8 +2199,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 4,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2241,8 +2241,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 2,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2274,8 +2274,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2317,8 +2317,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2350,8 +2350,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 2,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2395,8 +2395,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 3,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2428,8 +2428,8 @@
       "cadence": "weekly",
       "hours": "Sun–Tue 10am–5pm, Wed closed, Thu 10am–5pm, Fri–Sat 10am–9pm",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 3,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2461,8 +2461,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2499,8 +2499,8 @@
       "cadence": "daily",
       "hours": "Mon–Fri 10am–6pm or by appointment (summer hours)",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 2,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2532,8 +2532,8 @@
       "cadence": "daily",
       "hours": "12–6pm, Sat from 10am, closed Tue–Wed",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 3,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2565,8 +2565,8 @@
       "cadence": "weekly",
       "hours": "Mon–Thu, Sat–Sun 10:30am–5:30pm; Fri 10:30am–8:30pm",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 4,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2598,8 +2598,8 @@
       "cadence": "weekly",
       "hours": "Tue–Thu, Sat–Sun 10:30am–5pm; Fri 10:30am–8pm; closed Mon",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 4,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2631,8 +2631,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2671,8 +2671,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 3,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2715,8 +2715,8 @@
       "cadence": "weekly",
       "hours": "Currently closed for construction/restoration; reopening planned Autumn 2026 with regular hours Mon, Wed–Sun 10am–6pm (closed Tue)",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 3,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2754,8 +2754,8 @@
       "cadence": "weekly",
       "hours": "Thu 11am–9pm; other days generally 11–6, closed Mon–Tue — confirm at newmuseum.org/visit",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 12,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2798,8 +2798,8 @@
       "cadence": "weekly",
       "hours": "Tue–Sat 10–6 (per secondary listing aggregators — gallery's own /visit and /about pages 404'd; phone 212-375-8043 also secondhand)",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 6,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2831,8 +2831,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2864,8 +2864,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2902,8 +2902,8 @@
       "cadence": "weekly",
       "hours": "Wed–Sun 11am–6pm, closed Mon–Tue",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 6,
         "consecutive_failures": 0,
         "status": "ok"
@@ -2941,10 +2941,10 @@
       "cadence": "weekly",
       "hours": "Tue–Sat 10–6",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
         "last_success": "2026-10-28T17:36:49.380Z",
         "record_count": 1,
-        "consecutive_failures": 33,
+        "consecutive_failures": 34,
         "status": "stale"
       },
       "notes": "Formerly James Cohan Gallery — rebranded to NORR COHAN on 2026-07-15 as partner David Norr assumed sole ownership after James and Jane Cohan stepped back (per The Art Newspaper, Artforum, ARTnews). Registry id kept as historical continuity anchor; consider aliasing 'james-cohan' -> 'norr-cohan' in resolution layer since press/backlinks will use both names for a transition period. Domain jamescohan.com unchanged. Both Tribeca spaces dark as of 2026-08-17; next show (Savdie/Soutine at 48 Walker, Vicky Colombet at 52 Walker) opens 2026-09-10/09-17. NOTE: 52 Walker Street address is also claimed by a separate registry venue (David Zwirner's '52-walker', main floor/entrance) — this appears to be a shared building with multiple gallery tenants on different floors; needs physical/on-site verification before geocoding assumes identical coordinates for both venues' spaces.\n\nFingerprint (2026-08-18): artlogic — artlogic.net reference in HTML."
@@ -2981,8 +2981,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3014,8 +3014,8 @@
       "cadence": "weekly",
       "hours": "Tue–Sat 10–6",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3059,8 +3059,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 6,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3100,8 +3100,8 @@
       "cadence": "weekly",
       "hours": "Wed–Sat, 11am–6pm and by appointment",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3133,8 +3133,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 2,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3166,8 +3166,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3208,8 +3208,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 3,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3252,8 +3252,8 @@
       "cadence": "weekly",
       "hours": "Mon–Fri 10–6 (392 Broadway); Mon–Fri 11–6 (390 Broadway)",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 2,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3291,8 +3291,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 2,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3332,8 +3332,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 3,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3365,8 +3365,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 2,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3398,8 +3398,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3435,8 +3435,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3476,11 +3476,11 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-10-28T17:36:49.380Z",
-        "record_count": 1,
-        "consecutive_failures": 33,
-        "status": "stale"
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
+        "record_count": 0,
+        "consecutive_failures": 0,
+        "status": "ok"
       },
       "notes": "Dark for summer 2026 per own site as of add date; 30th-anniversary exhibition opens Sept 19, 2026.\n\nAdded 2026-08-18 as part of a Brooklyn/Queens/artist-run/Chelsea-Soho-UES expansion pass. Verified real and currently operating via the venue's own website (title/existence check) at add time; NOT yet given the deep multi-source cross-referencing the original Tribeca/LES seed set received — treat current-exhibition data as unverified until a crawl or closer look confirms it. Platform fingerprinting and adapter work not yet done; starts on manual.\n\nFingerprint (2026-08-18): wordpress — /wp-json/ reachable.\n\nAdapter (2026-10-07): manual -> html. WordPress theme /exhibitions grid (custom post type smackmellon_exhibits): h3.entry-title + .post-date range."
     },
@@ -3518,8 +3518,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 3,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3558,8 +3558,8 @@
       "cadence": "weekly",
       "hours": "Wed–Sat 12–6pm",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 6,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3591,8 +3591,8 @@
       "cadence": "weekly",
       "hours": "Closed for construction",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3624,8 +3624,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3657,8 +3657,8 @@
       "cadence": "weekly",
       "hours": "Public hours vary by program; office Mon–Fri 10am–6pm — see thekitchen.org/on-view",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3690,8 +3690,8 @@
       "cadence": "weekly",
       "hours": "Tue–Sat 12–6, or by appointment",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3732,8 +3732,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3773,8 +3773,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3806,8 +3806,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3835,8 +3835,8 @@
       "cadence": "weekly",
       "hours": "Open by appointment",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3873,9 +3873,9 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
-        "record_count": 2,
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
+        "record_count": 1,
         "consecutive_failures": 0,
         "status": "ok"
       },
@@ -3906,8 +3906,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 0,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3946,8 +3946,8 @@
       "cadence": "weekly",
       "hours": "Tue–Sat, 11am–6pm",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 4,
         "consecutive_failures": 0,
         "status": "ok"
@@ -3979,8 +3979,8 @@
       "cadence": "daily",
       "hours": "Mon–Sun 10:30am–6pm, Fri until 10pm",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 6,
         "consecutive_failures": 0,
         "status": "ok"
@@ -4012,8 +4012,8 @@
       "cadence": "weekly",
       "hours": "Not confirmed from site — verify",
       "health": {
-        "last_attempt": "2026-12-06T19:39:31.673Z",
-        "last_success": "2026-12-06T19:39:31.673Z",
+        "last_attempt": "2026-12-08T00:57:41.630Z",
+        "last_success": "2026-12-08T00:57:41.630Z",
         "record_count": 3,
         "consecutive_failures": 0,
         "status": "ok"
@@ -4038,12 +4038,12 @@
       "excerpt": "",
       "press_release_url": null,
       "image_urls": [
-        "https://www.15orient.com/files/gimgs/1_Niklas%20Taleb%20DSF2082_E%20copy%203.jpg"
+        "https://15orient.com/files/gimgs/1_Niklas%20Taleb%20DSF2082_E%20copy%203.jpg"
       ],
       "image_credit": null,
       "works": [],
       "source_url": "https://15orient.com/#doppelagent",
-      "fetched_at": "2026-12-06T19:39:32.311Z",
+      "fetched_at": "2026-12-08T00:57:41.934Z",
       "confidence": 0.55
     },
     {
@@ -4068,7 +4068,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://47canal.us/exhibitions/in-beauty-it-was-begun",
-      "fetched_at": "2026-12-06T19:39:32.825Z",
+      "fetched_at": "2026-12-08T00:57:42.350Z",
       "confidence": 0.7
     },
     {
@@ -4090,7 +4090,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://acagalleries.com/exhibitions/90-john-baeder-america",
-      "fetched_at": "2026-12-06T19:39:33.667Z",
+      "fetched_at": "2026-12-08T00:57:44.397Z",
       "confidence": 0.85
     },
     {
@@ -4112,7 +4112,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.airgallery.org/exhibitions/invasive-thoughts-mothers-and-monsters",
-      "fetched_at": "2026-12-06T19:39:40.200Z",
+      "fetched_at": "2026-12-08T00:57:49.655Z",
       "confidence": 0.7
     },
     {
@@ -4134,7 +4134,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.airgallery.org/exhibitions/paper-doll",
-      "fetched_at": "2026-12-06T19:39:40.200Z",
+      "fetched_at": "2026-12-08T00:57:49.655Z",
       "confidence": 0.7
     },
     {
@@ -4156,7 +4156,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.airgallery.org/exhibitions/a-cathedral-inside",
-      "fetched_at": "2026-12-06T19:39:40.200Z",
+      "fetched_at": "2026-12-08T00:57:49.655Z",
       "confidence": 0.7
     },
     {
@@ -4178,7 +4178,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.alexandergray.com/exhibitions/912-steve-locke-i-said-what-i-said",
-      "fetched_at": "2026-12-06T19:39:41.763Z",
+      "fetched_at": "2026-12-08T00:57:50.931Z",
       "confidence": 0.85
     },
     {
@@ -4203,7 +4203,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.amoseno.org/current#material-immaterial",
-      "fetched_at": "2026-12-06T19:39:45.302Z",
+      "fetched_at": "2026-12-08T00:57:53.773Z",
       "confidence": 0.7
     },
     {
@@ -4228,7 +4228,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.amoseno.org/upcoming#systems-of-being",
-      "fetched_at": "2026-12-06T19:39:45.788Z",
+      "fetched_at": "2026-12-08T00:57:53.913Z",
       "confidence": 0.7
     },
     {
@@ -4257,7 +4257,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.edlingallery.com/exhibitions/beverly-buchanan-ruination-and-regeneration",
-      "fetched_at": "2026-12-06T19:39:47.822Z",
+      "fetched_at": "2026-12-08T00:57:55.805Z",
       "confidence": 0.85
     },
     {
@@ -4284,7 +4284,7 @@
       "image_credit": "Elisabeth Bernstein",
       "works": [],
       "source_url": "https://www.andrewkreps.com/exhibitions/heitor-dos-prazeres",
-      "fetched_at": "2026-12-06T19:39:52.092Z",
+      "fetched_at": "2026-12-08T00:57:59.611Z",
       "confidence": 0.85
     },
     {
@@ -4315,7 +4315,7 @@
       "image_credit": "Maki Katayama and Hikari Ono, As a moment and as an accumulation , installation view, The Upstairs at Bortolami, New York, 2026. Photo: Guang Xu.",
       "works": [],
       "source_url": "https://www.bortolamigallery.com/exhibitions/as-a-moment-and-as-an-accumulation",
-      "fetched_at": "2026-12-06T19:39:57.744Z",
+      "fetched_at": "2026-12-08T00:58:02.941Z",
       "confidence": 0.9
     },
     {
@@ -4352,7 +4352,7 @@
       "image_credit": "Rebecca Morris, #35 , installation view, Bortolami, New York, 2026. Photography by Guang Xu.",
       "works": [],
       "source_url": "https://www.bortolamigallery.com/exhibitions/35",
-      "fetched_at": "2026-12-06T19:39:57.744Z",
+      "fetched_at": "2026-12-08T00:58:02.941Z",
       "confidence": 0.9
     },
     {
@@ -4378,7 +4378,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.bortolamigallery.com/exhibitions/imaginary-engine",
-      "fetched_at": "2026-12-06T19:39:57.744Z",
+      "fetched_at": "2026-12-08T00:58:02.941Z",
       "confidence": 0.9
     },
     {
@@ -4407,7 +4407,7 @@
       "image_credit": "Frieda Toranzo Jaeger, Arpa , 2026. Exhibition view of Industrial Symphony in Two Movements at the Zapopan Art Museum (MAZ). Photography by: Agustín Arce.",
       "works": [],
       "source_url": "https://www.bortolamigallery.com/exhibitions/industrial-symphony-in-two-movements",
-      "fetched_at": "2026-12-06T19:39:57.744Z",
+      "fetched_at": "2026-12-08T00:58:02.941Z",
       "confidence": 0.9
     },
     {
@@ -4434,7 +4434,7 @@
       "image_credit": "FLAG reframes Clockwork by expanding its more cinematic elements into an immersive stage set environment, where video becomes an immediate means of visualizing unseen, ordinary violence. Including scu",
       "works": [],
       "source_url": "https://www.bortolamigallery.com/exhibitions/clockwork",
-      "fetched_at": "2026-12-06T19:39:57.744Z",
+      "fetched_at": "2026-12-08T00:58:02.941Z",
       "confidence": 0.9
     },
     {
@@ -4460,7 +4460,7 @@
       "image_credit": "Installation view, Aki Sasamoto: XYZ , Pirelli HangarBicocca, Milan, 17 September, 2026 - 17 January, 2027",
       "works": [],
       "source_url": "https://www.bortolamigallery.com/exhibitions/xyz",
-      "fetched_at": "2026-12-06T19:39:57.744Z",
+      "fetched_at": "2026-12-08T00:58:02.941Z",
       "confidence": 0.9
     },
     {
@@ -4526,7 +4526,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://broadwaygallery.nyc/exhibitions/75-john-riepenhoff-surround",
-      "fetched_at": "2026-12-06T19:40:00.003Z",
+      "fetched_at": "2026-12-08T00:58:04.396Z",
       "confidence": 0.85
     },
     {
@@ -4572,33 +4572,6 @@
       "confidence": 0.6
     },
     {
-      "id": "ex-canada-85210cef9b",
-      "venue_id": "canada",
-      "space_label": "Booth C12, Miami Beach Convention Center",
-      "title": "Art Basel Miami Beach",
-      "artists": [
-        "Katherine Bradford",
-        "Katherine Bernhardt",
-        "RJ Messineo",
-        "Samara Golden"
-      ],
-      "kind": "group",
-      "opens": "2026-12-02",
-      "closes": "2026-12-06",
-      "opening_reception": null,
-      "status": "closed",
-      "excerpt": "Art Basel Miami Beach Miami Beach Convention Center December 2-6, 2026 Booth C12 Request Preview Katherine Bernhardt Katherine Bradford Samara Golden Kahlil Robert Irving Xylor Jane Lily Ludlow Lee Mary Manning RJ Messineo Scott Reeder Tyson Reeder Ken D. Resseger Hasani Sahlehe Eva Sturm-Gross Rach",
-      "press_release_url": null,
-      "image_urls": [
-        "https://cdn.sanity.io/images/97tg888g/production/aa03ea5cbe278113da50f10a3ff0df97f20c47fe-3801x4056.jpg?w=1200"
-      ],
-      "image_credit": null,
-      "works": [],
-      "source_url": "https://canadanewyork.com/exhibitions/art-basel-miami-beach",
-      "fetched_at": "2026-12-06T19:40:03.966Z",
-      "confidence": 0.9
-    },
-    {
       "id": "ex-canada-c5453f95dd",
       "venue_id": "canada",
       "space_label": "60 Lispenard St",
@@ -4625,7 +4598,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://canadanewyork.com/exhibitions/paintings-for-people",
-      "fetched_at": "2026-12-06T19:40:03.966Z",
+      "fetched_at": "2026-12-08T00:58:07.218Z",
       "confidence": 0.9
     },
     {
@@ -4657,7 +4630,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://canadanewyork.com/exhibitions/good-light",
-      "fetched_at": "2026-12-06T19:40:03.966Z",
+      "fetched_at": "2026-12-08T00:58:07.218Z",
       "confidence": 0.9
     },
     {
@@ -4681,7 +4654,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.chinatownsoup.nyc/galleryshows/2026/12/5/sutton-lake-lynch",
-      "fetched_at": "2026-12-06T19:40:06.205Z",
+      "fetched_at": "2026-12-08T00:58:07.893Z",
       "confidence": 0.55
     },
     {
@@ -4701,7 +4674,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://companygallery.us/exhibitions/i-can-t-live-with-out-you",
-      "fetched_at": "2026-12-06T19:40:06.877Z",
+      "fetched_at": "2026-12-08T00:58:08.366Z",
       "confidence": 0.9
     },
     {
@@ -4729,13 +4702,13 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://companygallery.us/exhibitions/evening-was-blue",
-      "fetched_at": "2026-12-06T19:40:06.877Z",
+      "fetched_at": "2026-12-08T00:58:08.366Z",
       "confidence": 0.9
     },
     {
       "id": "ex-company-gallery-36bd425750",
       "venue_id": "company-gallery",
-      "space_label": "Upper, Upper 2",
+      "space_label": "Upper 2, Upper",
       "title": "The Sword, the Horse, and the Silence",
       "artists": [],
       "kind": "group",
@@ -4760,7 +4733,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://companygallery.us/exhibitions/the-sword-the-horse-and-the-silence",
-      "fetched_at": "2026-12-06T19:40:06.877Z",
+      "fetched_at": "2026-12-08T00:58:08.366Z",
       "confidence": 0.9
     },
     {
@@ -4782,7 +4755,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.culturelablic.org/current-exhibitions#off-the-wall-2026",
-      "fetched_at": "2026-12-06T19:40:08.631Z",
+      "fetched_at": "2026-12-08T00:58:10.025Z",
       "confidence": 0.7
     },
     {
@@ -4874,7 +4847,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.entrance.nyc/63-victoire-bourgois-bathing-by-moonlight",
-      "fetched_at": "2026-12-06T19:40:10.198Z",
+      "fetched_at": "2026-12-08T00:58:10.859Z",
       "confidence": 0.7
     },
     {
@@ -4894,7 +4867,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://fierman.nyc/upcoming",
-      "fetched_at": "2026-12-06T19:40:12.595Z",
+      "fetched_at": "2026-12-08T00:58:12.851Z",
       "confidence": 0.4
     },
     {
@@ -4936,7 +4909,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://gagosian.com/exhibitions/2026/deana-lawson/",
-      "fetched_at": "2026-12-06T19:39:31.673Z",
+      "fetched_at": "2026-12-08T00:57:41.630Z",
       "confidence": 0.8
     },
     {
@@ -4958,7 +4931,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://gagosian.com/exhibitions/2026/jordan-wolfson/",
-      "fetched_at": "2026-12-06T19:39:31.673Z",
+      "fetched_at": "2026-12-08T00:57:41.630Z",
       "confidence": 0.8
     },
     {
@@ -4980,7 +4953,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.galeriebuchholz.de/exhibitions/sherrie-levine-galerie-buchholz-new-york-2026",
-      "fetched_at": "2026-12-06T19:40:15.699Z",
+      "fetched_at": "2026-12-08T00:58:15.202Z",
       "confidence": 0.7
     },
     {
@@ -5002,52 +4975,96 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.galerielelong.com/exhibitions/280-mildred-thompson-cosmos-calling",
-      "fetched_at": "2026-12-06T19:40:18.499Z",
+      "fetched_at": "2026-12-08T00:58:17.201Z",
       "confidence": 0.85
     },
     {
-      "id": "ex-gallery-henoch-13f8e12a54",
+      "id": "ex-gallery-henoch-44ac241991",
       "venue_id": "gallery-henoch",
       "space_label": null,
-      "title": "Liminal Spaces",
+      "title": "Structures",
       "artists": [],
       "kind": "solo",
-      "opens": "2026-11-12",
-      "closes": "2026-12-05",
+      "opens": null,
+      "closes": null,
       "opening_reception": null,
-      "status": "closing_soon",
+      "status": "open",
       "excerpt": "",
       "press_release_url": null,
       "image_urls": [
-        "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1077/usr/images/exhibitions/main_image_override/87/ez-657-image.jpg"
+        "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/galleryhenoch/images/view/08dbd33a3a6b7d3618088e883060f112j/galleryhenoch-alexandra-pacula-in-flight-2022.jpg"
       ],
       "image_credit": null,
       "works": [],
-      "source_url": "https://www.galleryhenoch.com/exhibitions/87-liminal-spaces-eric-zener",
-      "fetched_at": "2026-12-04T20:04:55.652Z",
-      "confidence": 0.85
+      "source_url": "https://www.galleryhenoch.com/exhibitions/48-structures-online-exhibition",
+      "fetched_at": "2026-12-08T00:58:20.887Z",
+      "confidence": 0.6
     },
     {
-      "id": "ex-gallery-henoch-6770a16e0a",
+      "id": "ex-gallery-henoch-05fb0f913a",
       "venue_id": "gallery-henoch",
       "space_label": null,
-      "title": "Art Miami 2026",
+      "title": "Contemplative Landscapes",
       "artists": [],
       "kind": "solo",
-      "opens": "2026-12-01",
-      "closes": "2026-12-06",
+      "opens": null,
+      "closes": null,
       "opening_reception": null,
-      "status": "closing_soon",
+      "status": "open",
       "excerpt": "",
       "press_release_url": null,
       "image_urls": [
-        "https://static-assets.artlogic.net/w_1200,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1077/usr/images/exhibitions/main_image_override/90/ss-269-crop.jpg"
+        "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/galleryhenoch/images/view/4f45fe84caa132640933e7ae723ff606j/galleryhenoch-john-evans-early-am-2005.jpg"
       ],
       "image_credit": null,
       "works": [],
-      "source_url": "https://www.galleryhenoch.com/exhibitions/90-art-miami-2026-am-122",
-      "fetched_at": "2026-12-04T20:04:55.652Z",
-      "confidence": 0.85
+      "source_url": "https://www.galleryhenoch.com/exhibitions/56-contemplative-landscapes-online-exhibition",
+      "fetched_at": "2026-12-08T00:58:20.887Z",
+      "confidence": 0.6
+    },
+    {
+      "id": "ex-gallery-henoch-826db17c8e",
+      "venue_id": "gallery-henoch",
+      "space_label": null,
+      "title": "Through the Female Gaze",
+      "artists": [],
+      "kind": "solo",
+      "opens": null,
+      "closes": null,
+      "opening_reception": null,
+      "status": "open",
+      "excerpt": "",
+      "press_release_url": null,
+      "image_urls": [
+        "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/galleryhenoch/images/view/179cb1b872d636a12f54c108c77e5753j/galleryhenoch-sharon-sprung-back-nude-of-r-2006.jpg"
+      ],
+      "image_credit": null,
+      "works": [],
+      "source_url": "https://www.galleryhenoch.com/exhibitions/57-through-the-female-gaze-online-show",
+      "fetched_at": "2026-12-08T00:58:20.887Z",
+      "confidence": 0.6
+    },
+    {
+      "id": "ex-gallery-henoch-d1d70cf325",
+      "venue_id": "gallery-henoch",
+      "space_label": null,
+      "title": "Reflections and Refractions",
+      "artists": [],
+      "kind": "solo",
+      "opens": null,
+      "closes": null,
+      "opening_reception": null,
+      "status": "open",
+      "excerpt": "",
+      "press_release_url": null,
+      "image_urls": [
+        "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1077/usr/images/exhibitions/main_image_override/60/ssm-255-candle-study.jpg"
+      ],
+      "image_credit": null,
+      "works": [],
+      "source_url": "https://www.galleryhenoch.com/exhibitions/60-reflections-and-refractions-online-exhibition",
+      "fetched_at": "2026-12-08T00:58:20.887Z",
+      "confidence": 0.6
     },
     {
       "id": "ex-guggenheim-84f3ac24f7",
@@ -5068,7 +5085,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.guggenheim.org/exhibition/peggy-guggenheim-in-london-the-making-of-a-collector",
-      "fetched_at": "2026-12-06T19:40:24.136Z",
+      "fetched_at": "2026-12-08T00:58:29.707Z",
       "confidence": 0.45
     },
     {
@@ -5090,7 +5107,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.guggenheim.org/exhibition/i-dream-in-another-language-do-ho-suh",
-      "fetched_at": "2026-12-06T19:40:24.450Z",
+      "fetched_at": "2026-12-08T00:58:30.029Z",
       "confidence": 0.45
     },
     {
@@ -5112,7 +5129,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.guggenheim.org/exhibition/collection-in-focus-zidane-a-21st-century-portrait",
-      "fetched_at": "2026-12-06T19:40:24.823Z",
+      "fetched_at": "2026-12-08T00:58:30.343Z",
       "confidence": 0.45
     },
     {
@@ -5134,7 +5151,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.guggenheim.org/exhibition/a-year-with-children-2026",
-      "fetched_at": "2026-12-06T19:40:25.187Z",
+      "fetched_at": "2026-12-08T00:58:30.651Z",
       "confidence": 0.45
     },
     {
@@ -5156,7 +5173,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.guggenheim.org/exhibition/taryn-simon",
-      "fetched_at": "2026-12-06T19:40:25.506Z",
+      "fetched_at": "2026-12-08T00:58:30.959Z",
       "confidence": 0.45
     },
     {
@@ -5178,7 +5195,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.guggenheim.org/exhibition/carol-bove",
-      "fetched_at": "2026-12-06T19:40:25.818Z",
+      "fetched_at": "2026-12-08T00:58:31.269Z",
       "confidence": 0.45
     },
     {
@@ -5240,7 +5257,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.jackshainman.com/exhibitions/donyel_ivyroyal_by_the_time_the_rain_comes_we_will_be_home",
-      "fetched_at": "2026-12-06T19:40:33.280Z",
+      "fetched_at": "2026-12-08T00:58:36.979Z",
       "confidence": 0.7
     },
     {
@@ -5300,7 +5317,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://deitch.com/new-york/exhibitions/isaac-escoto-3am-eternal",
-      "fetched_at": "2026-12-06T19:40:35.375Z",
+      "fetched_at": "2026-12-08T00:58:38.874Z",
       "confidence": 0.85
     },
     {
@@ -5324,7 +5341,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://deitch.com/new-york/exhibitions/michael-alvarez-i-see-you",
-      "fetched_at": "2026-12-06T19:40:35.375Z",
+      "fetched_at": "2026-12-08T00:58:38.874Z",
       "confidence": 0.85
     },
     {
@@ -5351,7 +5368,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://kaje.world/nick-irvin",
-      "fetched_at": "2026-12-06T19:40:37.140Z",
+      "fetched_at": "2026-12-08T00:58:41.820Z",
       "confidence": 0.7
     },
     {
@@ -5375,7 +5392,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://kaje.world/may-sun",
-      "fetched_at": "2026-12-06T19:40:37.284Z",
+      "fetched_at": "2026-12-08T00:58:41.867Z",
       "confidence": 0.7
     },
     {
@@ -5395,7 +5412,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://kaufmannrepetto.com/exhibitions-current/",
-      "fetched_at": "2026-12-06T19:40:39.572Z",
+      "fetched_at": "2026-12-08T00:58:43.543Z",
       "confidence": 0.4
     },
     {
@@ -5417,7 +5434,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.leslielohman.org/exhibitions#soft-spaces-sean-desiree-and-shikeith",
-      "fetched_at": "2026-12-06T19:40:45.032Z",
+      "fetched_at": "2026-12-08T00:58:46.261Z",
       "confidence": 0.7
     },
     {
@@ -5439,7 +5456,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.leslielohman.org/exhibitions#props-from-barakei-eikoh-hosoe-and-jason-wee",
-      "fetched_at": "2026-12-06T19:40:45.032Z",
+      "fetched_at": "2026-12-08T00:58:46.261Z",
       "confidence": 0.7
     },
     {
@@ -5461,7 +5478,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.leslielohman.org/exhibitions#shu-lea-cheang-lover-love",
-      "fetched_at": "2026-12-06T19:40:45.032Z",
+      "fetched_at": "2026-12-08T00:58:46.261Z",
       "confidence": 0.7
     },
     {
@@ -5483,7 +5500,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.leslielohman.org/exhibitions#hortensia-mi-kafchin-through-different-eyes",
-      "fetched_at": "2026-12-06T19:40:45.032Z",
+      "fetched_at": "2026-12-08T00:58:46.261Z",
       "confidence": 0.7
     },
     {
@@ -5505,7 +5522,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://lisson.com/exhibitions/myth-migration",
-      "fetched_at": "2026-12-06T19:40:46.444Z",
+      "fetched_at": "2026-12-08T00:58:47.728Z",
       "confidence": 0.7
     },
     {
@@ -5529,7 +5546,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://lisson.com/exhibitions/yu-hong-lisson-new-york",
-      "fetched_at": "2026-12-06T19:40:46.444Z",
+      "fetched_at": "2026-12-08T00:58:47.728Z",
       "confidence": 0.7
     },
     {
@@ -5558,7 +5575,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.luhringaugustine.com/exhibitions/jason-moran3",
-      "fetched_at": "2026-12-06T19:40:49.404Z",
+      "fetched_at": "2026-12-08T00:58:50.453Z",
       "confidence": 0.85
     },
     {
@@ -5589,7 +5606,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.luhringaugustine.com/exhibitions/maison-leleu-x-luhring-augustine",
-      "fetched_at": "2026-12-06T19:40:49.404Z",
+      "fetched_at": "2026-12-08T00:58:50.453Z",
       "confidence": 0.85
     },
     {
@@ -5613,7 +5630,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://matthewmarks.com/exhibitions/wade-guyton-sculpture-10-26",
-      "fetched_at": "2026-12-06T19:41:01.123Z",
+      "fetched_at": "2026-12-08T00:59:01.048Z",
       "confidence": 0.7
     },
     {
@@ -5637,7 +5654,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://matthewmarks.com/exhibitions/101-drawings-11-2026",
-      "fetched_at": "2026-12-06T19:41:01.123Z",
+      "fetched_at": "2026-12-08T00:59:01.048Z",
       "confidence": 0.7
     },
     {
@@ -5661,7 +5678,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://matthewmarks.com/exhibitions/jasper-johns-recent-drawings-11-2026",
-      "fetched_at": "2026-12-06T19:41:01.123Z",
+      "fetched_at": "2026-12-08T00:59:01.048Z",
       "confidence": 0.7
     },
     {
@@ -5743,7 +5760,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://miguelabreugallery.com/exhibitions/reds/",
-      "fetched_at": "2026-12-06T19:41:01.790Z",
+      "fetched_at": "2026-12-08T00:59:02.712Z",
       "confidence": 0.85
     },
     {
@@ -5765,7 +5782,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://miguelabreugallery.com/exhibitions/jimmy-raskins-curio-shop/",
-      "fetched_at": "2026-12-06T19:41:01.790Z",
+      "fetched_at": "2026-12-08T00:59:02.712Z",
       "confidence": 0.85
     },
     {
@@ -6055,7 +6072,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://nararoesler.art/exhibitions/300",
-      "fetched_at": "2026-12-06T19:41:05.111Z",
+      "fetched_at": "2026-12-08T00:59:05.460Z",
       "confidence": 0.6
     },
     {
@@ -6077,7 +6094,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://nararoesler.art/exhibitions/317",
-      "fetched_at": "2026-12-06T19:41:05.111Z",
+      "fetched_at": "2026-12-08T00:59:05.460Z",
       "confidence": 0.85
     },
     {
@@ -6099,7 +6116,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://nararoesler.art/exhibitions/318",
-      "fetched_at": "2026-12-06T19:41:05.111Z",
+      "fetched_at": "2026-12-08T00:59:05.460Z",
       "confidence": 0.85
     },
     {
@@ -6121,7 +6138,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.neuegalerie.org/exhibitions/1910",
-      "fetched_at": "2026-12-06T19:41:13.793Z",
+      "fetched_at": "2026-12-08T00:59:13.128Z",
       "confidence": 0.9
     },
     {
@@ -6143,7 +6160,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.neuegalerie.org/exhibitions/austrianmasterworks",
-      "fetched_at": "2026-12-06T19:41:13.793Z",
+      "fetched_at": "2026-12-08T00:59:13.128Z",
       "confidence": 0.9
     },
     {
@@ -6165,7 +6182,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.neuegalerie.org/exhibitions/25thanniversary",
-      "fetched_at": "2026-12-06T19:41:13.793Z",
+      "fetched_at": "2026-12-08T00:59:13.128Z",
       "confidence": 0.9
     },
     {
@@ -6187,7 +6204,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.newmuseum.org/exhibition/arthur-jafa-i-am-tony/",
-      "fetched_at": "2026-12-06T19:41:16.164Z",
+      "fetched_at": "2026-12-08T00:59:13.328Z",
       "confidence": 0.85
     },
     {
@@ -6209,7 +6226,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.newmuseum.org/exhibition/diego-marcon-arrivederci-piggies/",
-      "fetched_at": "2026-12-06T19:41:16.164Z",
+      "fetched_at": "2026-12-08T00:59:13.328Z",
       "confidence": 0.85
     },
     {
@@ -6231,7 +6248,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.newmuseum.org/exhibition/the-bowery-devils-mile/",
-      "fetched_at": "2026-12-06T19:41:16.164Z",
+      "fetched_at": "2026-12-08T00:59:13.328Z",
       "confidence": 0.85
     },
     {
@@ -6253,7 +6270,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.newmuseum.org/exhibition/hyundai-translocal-series-ho-tzu-nyen/",
-      "fetched_at": "2026-12-06T19:41:16.164Z",
+      "fetched_at": "2026-12-08T00:59:13.328Z",
       "confidence": 0.85
     },
     {
@@ -6275,7 +6292,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.newmuseum.org/exhibition/screens-series-umi-ishihara/",
-      "fetched_at": "2026-12-06T19:41:16.164Z",
+      "fetched_at": "2026-12-08T00:59:13.328Z",
       "confidence": 0.85
     },
     {
@@ -6297,7 +6314,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.newmuseum.org/exhibition/paul-mccarthy-holiday-window/",
-      "fetched_at": "2026-12-06T19:41:16.164Z",
+      "fetched_at": "2026-12-08T00:59:13.328Z",
       "confidence": 0.85
     },
     {
@@ -6319,7 +6336,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.newmuseum.org/exhibition/plaza-sarah-lucas-venus-victoria/",
-      "fetched_at": "2026-12-06T19:41:16.164Z",
+      "fetched_at": "2026-12-08T00:59:13.328Z",
       "confidence": 0.85
     },
     {
@@ -6341,7 +6358,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.newmuseum.org/exhibition/facade-tschabalala-self-art-lovers/",
-      "fetched_at": "2026-12-06T19:41:16.164Z",
+      "fetched_at": "2026-12-08T00:59:13.328Z",
       "confidence": 0.85
     },
     {
@@ -6363,7 +6380,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.newmuseum.org/exhibition/atrium-stair-klara-hosnedlova/",
-      "fetched_at": "2026-12-06T19:41:16.164Z",
+      "fetched_at": "2026-12-08T00:59:13.328Z",
       "confidence": 0.85
     },
     {
@@ -6385,7 +6402,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.newmuseum.org/exhibition/sixth-new-museum-triennial-the-outside-expands/",
-      "fetched_at": "2026-12-06T19:41:16.164Z",
+      "fetched_at": "2026-12-08T00:59:13.328Z",
       "confidence": 0.85
     },
     {
@@ -6407,7 +6424,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.newmuseum.org/exhibition/korakrit-arunanondchai-the-movie-inside-you-has-no-end/",
-      "fetched_at": "2026-12-06T19:41:16.164Z",
+      "fetched_at": "2026-12-08T00:59:13.328Z",
       "confidence": 0.85
     },
     {
@@ -6429,47 +6446,29 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.newmuseum.org/exhibition/suzanne-jackson-what-is-love/",
-      "fetched_at": "2026-12-06T19:41:16.164Z",
+      "fetched_at": "2026-12-08T00:59:13.328Z",
       "confidence": 0.85
-    },
-    {
-      "id": "ex-nicelle-beauchene-332e6c7793",
-      "venue_id": "nicelle-beauchene",
-      "space_label": null,
-      "title": "Wizards Light",
-      "artists": [],
-      "kind": "group",
-      "opens": "2027-12-10",
-      "closes": "2027-02-13",
-      "opening_reception": null,
-      "status": "upcoming",
-      "excerpt": "| Project Space David Benjamin Sherry Mailing List 7 FRANKLIN PLACE NEW YORK, NY 10013 gallery@nicellebeauchene.com | 212.375.8043 Top 7 FRANKLIN PLACE NEW YORK, NY 10013 gallery@nicellebeauchene.com | 212.375.8043",
-      "press_release_url": null,
-      "image_urls": [],
-      "image_credit": null,
-      "works": [],
-      "source_url": "https://nicellebeauchene.com/exhibitions/wizards-light-2/",
-      "fetched_at": "2026-12-06T19:41:16.604Z",
-      "confidence": 0.6
     },
     {
       "id": "ex-nicelle-beauchene-77ce7f4f8d",
       "venue_id": "nicelle-beauchene",
       "space_label": null,
-      "title": "Wizards Light",
+      "title": "Wizard’s Light",
       "artists": [],
       "kind": "group",
       "opens": "2027-12-10",
       "closes": "2027-02-13",
       "opening_reception": null,
       "status": "upcoming",
-      "excerpt": "| Project Space David Benjamin Sherry Mailing List 7 FRANKLIN PLACE NEW YORK, NY 10013 gallery@nicellebeauchene.com | 212.375.8043 Top 7 FRANKLIN PLACE NEW YORK, NY 10013 gallery@nicellebeauchene.com | 212.375.8043",
+      "excerpt": "| Project Space David Benjamin Sherry Wizard's Light (Total Solar Eclipse) , 2026 Hand tray-processed unique chromogenic photogram \"> David Benjamin Sherry Wizard's Light (Total Solar Eclipse) , 2026 Hand tray-processed unique chromogenic photogram Press Release December 10, 2026-February 13, 2027 O",
       "press_release_url": null,
-      "image_urls": [],
+      "image_urls": [
+        "https://nicellebeauchene.com/wp-content/uploads/2026/11/Nicelle-DBS-Drop-full-DP3-1130x1280.jpg"
+      ],
       "image_credit": null,
       "works": [],
       "source_url": "https://nicellebeauchene.com/exhibitions/wizards-light/",
-      "fetched_at": "2026-12-06T19:41:16.928Z",
+      "fetched_at": "2026-12-08T00:59:14.380Z",
       "confidence": 0.6
     },
     {
@@ -6496,7 +6495,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://nicellebeauchene.com/exhibitions/selected-works/",
-      "fetched_at": "2026-12-06T19:41:17.344Z",
+      "fetched_at": "2026-12-08T00:59:14.942Z",
       "confidence": 0.6
     },
     {
@@ -6523,7 +6522,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://nicellebeauchene.com/exhibitions/the-cherry-orchard-other-plays/",
-      "fetched_at": "2026-12-06T19:41:17.769Z",
+      "fetched_at": "2026-12-08T00:59:15.548Z",
       "confidence": 0.6
     },
     {
@@ -6550,7 +6549,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://nicellebeauchene.com/exhibitions/miracle-paintings/",
-      "fetched_at": "2026-12-06T19:41:18.182Z",
+      "fetched_at": "2026-12-08T00:59:16.114Z",
       "confidence": 0.6
     },
     {
@@ -6577,7 +6576,34 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://nicellebeauchene.com/exhibitions/righting/",
-      "fetched_at": "2026-12-06T19:41:18.509Z",
+      "fetched_at": "2026-12-08T00:59:16.714Z",
+      "confidence": 0.6
+    },
+    {
+      "id": "ex-nicelle-beauchene-2e121a7319",
+      "venue_id": "nicelle-beauchene",
+      "space_label": null,
+      "title": "Blue State",
+      "artists": [],
+      "kind": "group",
+      "opens": "2026-09-09",
+      "closes": "2026-10-10",
+      "opening_reception": null,
+      "status": "closed",
+      "excerpt": "Alice Tippit Press Release | Download Press Release [PDF] Blue State , 2026 \"> Blue State , 2026\"/> Installation view, Blue State , 2026 Blue State , 2026 \"> Blue State , 2026\"/> Installation view, Blue State , 2026 Blue State , 2026 \"> Blue State , 2026\"/> Installation view, Blue State , 2026 Blue ",
+      "press_release_url": null,
+      "image_urls": [
+        "https://nicellebeauchene.com/wp-content/uploads/2026/08/JSP4957-larger-sRGB-credit-JSP-Art-Photography-1280x853.jpg",
+        "https://nicellebeauchene.com/wp-content/uploads/2026/08/JSP4950-web-credit-JSP-Art-Photography-1280x853.jpg",
+        "https://nicellebeauchene.com/wp-content/uploads/2026/08/JSP4951-web-credit-JSP-Art-Photography-1280x853.jpg",
+        "https://nicellebeauchene.com/wp-content/uploads/2026/08/JSP4945-web-credit-JSP-Art-Photography-1280x853.jpg",
+        "https://nicellebeauchene.com/wp-content/uploads/2026/08/JSP4959-HF-BR8S4-web-credit-JSP-Art-Photography-1280x853.jpg",
+        "https://nicellebeauchene.com/wp-content/uploads/2026/08/JSP4961-HF-BR8S4-web-credit-JSP-Art-Photography-1280x853.jpg"
+      ],
+      "image_credit": null,
+      "works": [],
+      "source_url": "https://nicellebeauchene.com/exhibitions/blue-state/",
+      "fetched_at": "2026-12-08T00:59:17.322Z",
       "confidence": 0.6
     },
     {
@@ -6599,7 +6625,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.nicolavassell.com/exhibitions/39-pam-glick-pg-13",
-      "fetched_at": "2026-12-06T19:41:22.265Z",
+      "fetched_at": "2026-12-08T00:59:19.219Z",
       "confidence": 0.85
     },
     {
@@ -6621,7 +6647,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.noguchi.org/museum/exhibitions/view/noguchi-to-asawa-designing-postwar-america/",
-      "fetched_at": "2026-12-06T19:41:31.892Z",
+      "fetched_at": "2026-12-08T00:59:26.070Z",
       "confidence": 0.45
     },
     {
@@ -6643,7 +6669,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.noguchi.org/museum/exhibitions/view/noguchi-museum-x-ikenobo-40-years-in-new-york-a-living-tradition-of-flowers-and-space/",
-      "fetched_at": "2026-12-06T19:41:32.474Z",
+      "fetched_at": "2026-12-08T00:59:26.618Z",
       "confidence": 0.45
     },
     {
@@ -6665,7 +6691,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.noguchi.org/museum/exhibitions/view/isamu-noguchi-i-am-not-a-designer-2/",
-      "fetched_at": "2026-12-06T19:41:33.055Z",
+      "fetched_at": "2026-12-08T00:59:27.123Z",
       "confidence": 0.6
     },
     {
@@ -6687,7 +6713,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.noguchi.org/museum/exhibitions/view/no-ordinary-light-akari-at-75/",
-      "fetched_at": "2026-12-06T19:41:33.724Z",
+      "fetched_at": "2026-12-08T00:59:27.658Z",
       "confidence": 0.45
     },
     {
@@ -6709,7 +6735,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.noguchi.org/museum/exhibitions/view/ogata-paris-x-the-noguchi-museum-natures-way/",
-      "fetched_at": "2026-12-06T19:41:34.277Z",
+      "fetched_at": "2026-12-08T00:59:28.202Z",
       "confidence": 0.6
     },
     {
@@ -6731,7 +6757,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.noguchi.org/museum/exhibitions/view/isamu-noguchi-at-lever-house/",
-      "fetched_at": "2026-12-06T19:41:34.918Z",
+      "fetched_at": "2026-12-08T00:59:28.729Z",
       "confidence": 0.45
     },
     {
@@ -6776,7 +6802,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.oygprojects.com/upcoming#barbara-weissberger-eleanor-aldrich-open-call-2026-recipients",
-      "fetched_at": "2026-12-06T19:41:41.033Z",
+      "fetched_at": "2026-12-08T00:59:33.298Z",
       "confidence": 0.55
     },
     {
@@ -6800,7 +6826,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.pacegallery.com/exhibitions/lucas-samaras-boxes-reconstructions/",
-      "fetched_at": "2026-12-06T19:41:43.934Z",
+      "fetched_at": "2026-12-08T00:59:34.741Z",
       "confidence": 0.7
     },
     {
@@ -6825,7 +6851,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.pacegallery.com/exhibitions/elmgreen-dragset-transition/",
-      "fetched_at": "2026-12-06T19:41:43.934Z",
+      "fetched_at": "2026-12-08T00:59:34.741Z",
       "confidence": 0.7
     },
     {
@@ -6849,7 +6875,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.pacegallery.com/exhibitions/li-hei-di-the-year-of-mud/",
-      "fetched_at": "2026-12-06T19:41:43.934Z",
+      "fetched_at": "2026-12-08T00:59:34.741Z",
       "confidence": 0.7
     },
     {
@@ -6873,7 +6899,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.pacegallery.com/exhibitions/david-byrne-stairwell-drawings/",
-      "fetched_at": "2026-12-06T19:41:43.934Z",
+      "fetched_at": "2026-12-08T00:59:34.741Z",
       "confidence": 0.7
     },
     {
@@ -6897,7 +6923,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.pacegallery.com/exhibitions/amedeo-modigliani/",
-      "fetched_at": "2026-12-06T19:41:43.934Z",
+      "fetched_at": "2026-12-08T00:59:34.741Z",
       "confidence": 0.7
     },
     {
@@ -6921,7 +6947,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.pacegallery.com/exhibitions/rothko-gottlieb-surrealist-years/",
-      "fetched_at": "2026-12-06T19:41:43.934Z",
+      "fetched_at": "2026-12-08T00:59:34.741Z",
       "confidence": 0.7
     },
     {
@@ -6945,7 +6971,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.parentcompany.net/exhibitions#trinket",
-      "fetched_at": "2026-12-06T19:41:45.183Z",
+      "fetched_at": "2026-12-08T00:59:35.017Z",
       "confidence": 0.7
     },
     {
@@ -6975,7 +7001,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.paulacoopergallery.com/exhibitions/claes-oldenburg",
-      "fetched_at": "2026-12-06T19:41:47.879Z",
+      "fetched_at": "2026-12-08T00:59:37.556Z",
       "confidence": 0.85
     },
     {
@@ -7011,7 +7037,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.paulacoopergallery.com/exhibitions/art-is-for-the-spirit",
-      "fetched_at": "2026-12-06T19:41:47.879Z",
+      "fetched_at": "2026-12-08T00:59:37.556Z",
       "confidence": 0.85
     },
     {
@@ -7040,7 +7066,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.peterblumgallery.com/exhibitions/erik-lindman3",
-      "fetched_at": "2026-12-06T19:41:59.358Z",
+      "fetched_at": "2026-12-08T00:59:48.138Z",
       "confidence": 0.85
     },
     {
@@ -7067,7 +7093,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://pioneerworks.org/exhibitions/finnegan-shannon-there-is-no-me-without-you",
-      "fetched_at": "2026-12-06T19:42:03.287Z",
+      "fetched_at": "2026-12-08T00:59:52.225Z",
       "confidence": 0.7
     },
     {
@@ -7091,7 +7117,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://pioneerworks.org/exhibitions/lajune-mcmillian-child-ren-of-the-bloom",
-      "fetched_at": "2026-12-06T19:42:03.287Z",
+      "fetched_at": "2026-12-08T00:59:52.225Z",
       "confidence": 0.7
     },
     {
@@ -7115,7 +7141,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://pioneerworks.org/exhibitions/selva-aparicio-de-tot-cor-with-all-my-heart",
-      "fetched_at": "2026-12-06T19:42:03.287Z",
+      "fetched_at": "2026-12-08T00:59:52.225Z",
       "confidence": 0.7
     },
     {
@@ -7144,7 +7170,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.ppowgallery.com/exhibitions/adam-putnam5",
-      "fetched_at": "2026-12-06T19:42:06.066Z",
+      "fetched_at": "2026-12-08T00:59:54.724Z",
       "confidence": 0.85
     },
     {
@@ -7173,7 +7199,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.ppowgallery.com/exhibitions/grace-carney3",
-      "fetched_at": "2026-12-06T19:42:06.066Z",
+      "fetched_at": "2026-12-08T00:59:54.724Z",
       "confidence": 0.85
     },
     {
@@ -7278,7 +7304,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.sculpture-center.org/exhibitions/14935/aziz-hazara-coming-home",
-      "fetched_at": "2026-12-06T19:42:13.918Z",
+      "fetched_at": "2026-12-08T01:00:02.666Z",
       "confidence": 0.7
     },
     {
@@ -7300,7 +7326,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.sculpture-center.org/exhibitions/14942/cevdet-erek-americas",
-      "fetched_at": "2026-12-06T19:42:13.918Z",
+      "fetched_at": "2026-12-08T01:00:02.666Z",
       "confidence": 0.7
     },
     {
@@ -7322,7 +7348,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.sculpture-center.org/exhibitions/14938/yining-fei-feral-sediment",
-      "fetched_at": "2026-12-06T19:42:13.918Z",
+      "fetched_at": "2026-12-08T01:00:02.666Z",
       "confidence": 0.7
     },
     {
@@ -7351,7 +7377,7 @@
       "image_credit": "y: Adam Reich, New York, Courtesy: Sean Kelly, New York",
       "works": [],
       "source_url": "https://www.skny.com/exhibitions/kehinde-wiley3",
-      "fetched_at": "2026-12-06T19:42:16.002Z",
+      "fetched_at": "2026-12-08T01:00:04.450Z",
       "confidence": 0.85
     },
     {
@@ -7375,30 +7401,8 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.skny.com/exhibitions/brian-rochefort2",
-      "fetched_at": "2026-12-06T19:42:16.002Z",
+      "fetched_at": "2026-12-08T01:00:04.450Z",
       "confidence": 0.85
-    },
-    {
-      "id": "ex-smack-mellon-145ed3948e",
-      "venue_id": "smack-mellon",
-      "space_label": null,
-      "title": "How We Work: Smack Mellon at 30",
-      "artists": [],
-      "kind": "group",
-      "opens": "2026-09-19",
-      "closes": "2026-12-06",
-      "opening_reception": null,
-      "status": "open",
-      "excerpt": "",
-      "press_release_url": null,
-      "image_urls": [
-        "https://www.smackmellon.org/wp-content/uploads/2026/09/260925EFrossard_SMellon_at30_0587-300x200.jpg"
-      ],
-      "image_credit": null,
-      "works": [],
-      "source_url": "https://www.smackmellon.org/exhibition/how-we-work-smack-mellon-at-30/",
-      "fetched_at": "2026-10-28T17:39:27.500Z",
-      "confidence": 0.7
     },
     {
       "id": "ex-socrates-sculpture-park-3569768d66",
@@ -7421,7 +7425,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://socratessculpturepark.org/exhibition/homecoming-chakaia-booker/",
-      "fetched_at": "2026-12-06T19:42:25.890Z",
+      "fetched_at": "2026-12-08T01:00:14.052Z",
       "confidence": 0.7
     },
     {
@@ -7454,7 +7458,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://socratessculpturepark.org/exhibition/artists-choose-artists-the-socrates-annual-fellowship-anniversary/",
-      "fetched_at": "2026-12-06T19:42:25.890Z",
+      "fetched_at": "2026-12-08T01:00:14.052Z",
       "confidence": 0.7
     },
     {
@@ -7478,7 +7482,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://socratessculpturepark.org/exhibition/homecoming-sanford-biggers/",
-      "fetched_at": "2026-12-06T19:42:25.890Z",
+      "fetched_at": "2026-12-08T01:00:14.052Z",
       "confidence": 0.7
     },
     {
@@ -7505,7 +7509,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://storefront.nyc/program/the-biography-of-a-building-runiks-house-of-culture-by-petrit-halilaj-and-hajde-foundation-with-ars-atelie/",
-      "fetched_at": "2026-12-06T19:42:26.697Z",
+      "fetched_at": "2026-12-08T01:00:14.346Z",
       "confidence": 0.6
     },
     {
@@ -7532,7 +7536,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://storefront.nyc/program/longings-returns-by-sim-chi-yin/",
-      "fetched_at": "2026-12-06T19:42:27.279Z",
+      "fetched_at": "2026-12-08T01:00:14.660Z",
       "confidence": 0.6
     },
     {
@@ -7559,7 +7563,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://storefront.nyc/program/black-fire-by-thandi-loewenson/",
-      "fetched_at": "2026-12-06T19:42:27.704Z",
+      "fetched_at": "2026-12-08T01:00:14.975Z",
       "confidence": 0.6
     },
     {
@@ -7586,7 +7590,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://storefront.nyc/program/perforation-ellipse-by-alison-nguyen/",
-      "fetched_at": "2026-12-06T19:42:28.289Z",
+      "fetched_at": "2026-12-08T01:00:15.290Z",
       "confidence": 0.6
     },
     {
@@ -7613,7 +7617,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://storefront.nyc/program/public-address-by-alex-strada/",
-      "fetched_at": "2026-12-06T19:42:28.888Z",
+      "fetched_at": "2026-12-08T01:00:15.606Z",
       "confidence": 0.45
     },
     {
@@ -7640,7 +7644,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://storefront.nyc/program/territorio-vivo-by-sertao-negro/",
-      "fetched_at": "2026-12-06T19:42:29.316Z",
+      "fetched_at": "2026-12-08T01:00:15.923Z",
       "confidence": 0.6
     },
     {
@@ -7662,7 +7666,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://tigerstrikesasteroid.com/new-york-benefit",
-      "fetched_at": "2026-12-06T19:42:30.222Z",
+      "fetched_at": "2026-12-08T01:00:16.554Z",
       "confidence": 0.55
     },
     {
@@ -7691,7 +7695,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://transmitter.nyc/",
-      "fetched_at": "2026-12-06T19:42:31.231Z",
+      "fetched_at": "2026-12-08T01:00:16.851Z",
       "confidence": 0.7
     },
     {
@@ -7713,29 +7717,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.underdonk.com/exhibitions/winter-wunderdonk-2026",
-      "fetched_at": "2026-12-06T19:42:31.849Z",
-      "confidence": 0.7
-    },
-    {
-      "id": "ex-underdonk-3f4e439354",
-      "venue_id": "underdonk",
-      "space_label": null,
-      "title": "The Flatbed Picture Plane",
-      "artists": [],
-      "kind": "group",
-      "opens": "2026-11-06",
-      "closes": "2026-12-06",
-      "opening_reception": null,
-      "status": "closed",
-      "excerpt": "",
-      "press_release_url": null,
-      "image_urls": [
-        "https://images.squarespace-cdn.com/content/v1/6733ac057f8b426c22aea757/1793576690639-QVSOE0U754RY2KON2K4E/flatbed-picture-plane-formatted.jpg"
-      ],
-      "image_credit": null,
-      "works": [],
-      "source_url": "https://www.underdonk.com/exhibitions/the-flatbed-picture-plane",
-      "fetched_at": "2026-12-06T19:42:31.849Z",
+      "fetched_at": "2026-12-08T01:00:17.706Z",
       "confidence": 0.7
     },
     {
@@ -7759,7 +7741,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://whitecolumns.org/exhibitions/marc-hundley/",
-      "fetched_at": "2026-12-06T19:42:32.924Z",
+      "fetched_at": "2026-12-08T01:00:18.607Z",
       "confidence": 0.7
     },
     {
@@ -7783,7 +7765,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://whitecolumns.org/exhibitions/claire-watson/",
-      "fetched_at": "2026-12-06T19:42:32.924Z",
+      "fetched_at": "2026-12-08T01:00:18.607Z",
       "confidence": 0.7
     },
     {
@@ -7807,7 +7789,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://whitecolumns.org/exhibitions/shop-artists-who-do-shirts/",
-      "fetched_at": "2026-12-06T19:42:32.924Z",
+      "fetched_at": "2026-12-08T01:00:18.607Z",
       "confidence": 0.7
     },
     {
@@ -7831,7 +7813,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://whitecolumns.org/exhibitions/white-columns-online-38-clothesnot-fashion-curated-by-gemma-cirignano/",
-      "fetched_at": "2026-12-06T19:42:32.924Z",
+      "fetched_at": "2026-12-08T01:00:18.607Z",
       "confidence": 0.7
     },
     {
@@ -8015,7 +7997,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.yanceyrichardson.com/exhibitions/art-basel-miami-beach-20262",
-      "fetched_at": "2026-12-06T19:42:34.574Z",
+      "fetched_at": "2026-12-08T01:00:20.351Z",
       "confidence": 0.85
     },
     {
@@ -8044,7 +8026,7 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.yanceyrichardson.com/exhibitions/karen-gunderson",
-      "fetched_at": "2026-12-06T19:42:34.574Z",
+      "fetched_at": "2026-12-08T01:00:20.351Z",
       "confidence": 0.85
     },
     {
@@ -8071,11 +8053,71 @@
       "image_credit": null,
       "works": [],
       "source_url": "https://www.yanceyrichardson.com/exhibitions/sharon-core5",
-      "fetched_at": "2026-12-06T19:42:34.574Z",
+      "fetched_at": "2026-12-08T01:00:20.351Z",
       "confidence": 0.85
     }
   ],
   "articles": [
+    {
+      "id": "article-artforum-ebb3b0ada578",
+      "outlet": "Artforum",
+      "headline": "La Monte Young, Father of Minimalist Music, Dead at 91",
+      "byline": "News Desk",
+      "published": "2026-12-07T22:52:17.000Z",
+      "url": "https://www.artforum.com/news/la-monte-young-father-of-minimalist-music-dies-at-91-1234765318/",
+      "excerpt": "Experimental composer and musician La Monte Young, who in the 1960s radically reshaped contemporary music through the use of sustained tones, died at his New York home on December 4. He was ninety-one. His death was announced by his longtime disciple Jung Hee Choi. Wedding the drone, the harmonic ba",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
+    {
+      "id": "article-artforum-c424ec3343ac",
+      "outlet": "Artforum",
+      "headline": "The Painterly Freedom of Brice Marden",
+      "byline": "Hal Foster",
+      "published": "2026-12-07T20:48:29.000Z",
+      "url": "https://www.artforum.com/columns/hal-foster-brice-marden-1234765319/",
+      "excerpt": "Marden’s paintings of the late 1980s gave new life to the language of abstraction",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
+    {
+      "id": "article-artforum-371e12c38c61",
+      "outlet": "Artforum",
+      "headline": "Trump Posts Renderings of a Redesigned Kennedy Center",
+      "byline": "News Desk",
+      "published": "2026-12-07T15:29:44.000Z",
+      "url": "https://www.artforum.com/news/trump-posts-renderings-of-redesigned-kennedy-center-1234765296/",
+      "excerpt": "A day after a federal judge allowed President Trump to close the Kennedy Center in Washington, DC, for a two-year renovation, Trump shared renderings of a completely revamped building exterior, overhauled in a Greco-Roman style, in a post on Truth Social. Designed by Edward Durell Stone and opened i",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
+    {
+      "id": "article-artforum-540aef481cf7",
+      "outlet": "Artforum",
+      "headline": "Figures of Modernism",
+      "byline": "Theo Belci",
+      "published": "2026-12-07T15:23:38.000Z",
+      "url": "https://www.artforum.com/columns/figures-of-modernism-fta-1234765297/",
+      "excerpt": "Revisiting Klaus Kertess's abridged history of the human body in Modernist painting",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
     {
       "id": "article-artforum-78931491842d",
       "outlet": "Artforum",
@@ -8122,58 +8164,13 @@
       "link_confidence": 0
     },
     {
-      "id": "article-artforum-c515c1c6eac5",
-      "outlet": "Artforum",
-      "headline": "Smithsonian Appoints Shanita Brackett Director of Its African American Museum",
-      "byline": "News Desk",
-      "published": "2026-12-03T20:21:38.000Z",
-      "url": "https://www.artforum.com/news/shanita-brackett-leads-smithsonian-african-american-museum-1234765082/",
-      "excerpt": "The Smithsonian today announced Shanita Brackett as the new permanent director of its National Museum of African American History and Culture, effective December 14. Brackett joined the Washington, DC, institution in 2016, the year it opened, and has held several positions there, most recently servi",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [],
-        "artist_names": []
-      },
-      "link_confidence": 0
-    },
-    {
-      "id": "article-artforum-c4de5ac8c929",
-      "outlet": "Artforum",
-      "headline": "Claire Tabouret’s Stained-Glass Windows for Notre Dame to Be Unveiled",
-      "byline": "News Desk",
-      "published": "2026-12-03T17:11:04.000Z",
-      "url": "https://www.artforum.com/news/claire-tabouret-stained-glass-windows-notre-dame-unveiled-1234765076/",
-      "excerpt": "Claire Tabouret’s six new stained-glass windows for Notre Dame have been installed on the cathedral’s south side and will be revealed on Monday by French President Emmanuel Macron, according to Artnews. The installation of the windows is the last step in the restoration of Notre Dame after the 2019 ",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [],
-        "artist_names": []
-      },
-      "link_confidence": 0
-    },
-    {
-      "id": "article-artforum-2a869764c6cb",
-      "outlet": "Artforum",
-      "headline": "Bennett College Elicits Controversy in Sale of Aaron Douglas Painting of Harriet Tubman",
-      "byline": "News Desk",
-      "published": "2026-12-02T23:06:39.000Z",
-      "url": "https://www.artforum.com/news/bennett-college-aaron-douglas-painting-of-harriet-tubman-1234765043/",
-      "excerpt": "Bennett College, a historically Black women’s college in Greensboro, North Carolina, has auctioned off a painting of Underground Railroad leader Harriet Tubman to an undisclosed buyer for $14.5 million. The monumental painting (roughly four by six feet large) features Tubman in a soft-green silhouet",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [],
-        "artist_names": []
-      },
-      "link_confidence": 0
-    },
-    {
-      "id": "article-artnews-b945accfc6c4",
+      "id": "article-artnews-1d0c763eb0e9",
       "outlet": "ARTnews",
-      "headline": "Is the Left Finally Funny?",
-      "byline": "Emily Watlington",
-      "published": "2026-12-06T10:00:00.000Z",
-      "url": "https://www.artnews.com/art-in-america/features/trump-epstien-secret-handshake-guerilla-gold-statues-1234809202/",
-      "excerpt": "Guerilla gold statues are the Left's new aesthetic.",
+      "headline": "Trump Releases Renderings Showing Proposed Changes to Kennedy Center and Lincoln Memorial",
+      "byline": "Maximilíano Durón",
+      "published": "2026-12-07T22:09:31.000Z",
+      "url": "https://www.artnews.com/art-news/news/trump-new-renderings-changes-kennedy-center-lincoln-memorial-1234809682/",
+      "excerpt": "A federal judge ruled that the two-year closure of the Kennedy Center could move forward last week.",
       "links": {
         "exhibition_id": null,
         "venue_ids": [],
@@ -8182,58 +8179,13 @@
       "link_confidence": 0
     },
     {
-      "id": "article-artnews-5f03e32faba8",
+      "id": "article-artnews-3c2a878720b1",
       "outlet": "ARTnews",
-      "headline": "No Stopping Any Time: Seventy-two Hours at Art Basel Miami Beach",
-      "byline": "Daniel Cassady",
-      "published": "2026-12-05T14:12:09.000Z",
-      "url": "https://www.artnews.com/art-news/news/art-basel-miami-beach-2026-parties-nightlife-1234809281/",
-      "excerpt": "From champagne receptions and exclusive dinners to stand-up comedy and a humiliating chess defeat, three nights on the art world's most exhausting social circuit.",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [],
-        "artist_names": []
-      },
-      "link_confidence": 0
-    },
-    {
-      "id": "article-artnews-b3ef8a8abfb0",
-      "outlet": "ARTnews",
-      "headline": "Two Surrealist Book Shows Set the Pleasure of Print Against Our Digital Doldrums",
-      "byline": "Ara H. Merjian",
-      "published": "2026-12-05T10:00:00.000Z",
-      "url": "https://www.artnews.com/art-in-america/aia-reviews/surrealist-book-moma-mfa-boston-man-ray-1234809077/",
-      "excerpt": "Books formed one of the foremost vehicles of Surrealist collaboration.",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [],
-        "artist_names": []
-      },
-      "link_confidence": 0
-    },
-    {
-      "id": "article-artnews-2b2459227bd0",
-      "outlet": "ARTnews",
-      "headline": "Frédéric Rouzaud of Champagne House Maison Louis Roederer on Helping Emerging Artists Find Lasting Audiences",
-      "byline": "The Editors of ARTnews",
-      "published": "2026-12-04T19:43:01.000Z",
-      "url": "https://www.artnews.com/art-news/news/art-week-nyc-maison-louis-roederer-champagne-frederic-rouzaud-patronage-1234809069/",
-      "excerpt": "Rouzard, the seventh generation of his family to lead the Roederer Champagne house, started the foundation in 2011.",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [],
-        "artist_names": []
-      },
-      "link_confidence": 0
-    },
-    {
-      "id": "article-artnews-684714951457",
-      "outlet": "ARTnews",
-      "headline": "Masterworks Acquires Rally, Bringing Fractional Platform’s 100,000-Plus Users Into Art Business",
+      "headline": "Smithsonian Submits Slate of Board Replacements to Congress Amid Wider Battle With Trump",
       "byline": "Harrison Jacobs",
-      "published": "2026-12-04T19:41:55.000Z",
-      "url": "https://www.artnews.com/art-news/market/masterworks-acquires-rally-fractional-investment-company-1234809215/",
-      "excerpt": "Rally, one of the first fractional investing platforms, had planned to convert to a publicly traded fund.",
+      "published": "2026-12-07T22:02:51.000Z",
+      "url": "https://www.artnews.com/art-news/news/smithsonian-submits-slate-of-board-replacements-to-congress-1234809650/",
+      "excerpt": "The Smithsonian Institution has submitted a slate of six nominees to fill vacancies on its Board of Regents, after months of delay.",
       "links": {
         "exhibition_id": null,
         "venue_ids": [],
@@ -8242,13 +8194,13 @@
       "link_confidence": 0
     },
     {
-      "id": "article-artnews-18d1a9ef98cb",
+      "id": "article-artnews-623c5fb2eba6",
       "outlet": "ARTnews",
-      "headline": "Judge Rules That Kennedy Center Can Close for Two Years for Renovations, a ‘Win’ for Trump",
-      "byline": "Alex Greenberger",
-      "published": "2026-12-04T19:40:07.000Z",
-      "url": "https://www.artnews.com/art-news/news/kennedy-center-judge-rules-closure-two-years-trump-1234809229/",
-      "excerpt": "Donald Trump treated the closure as a \"BIG WIN.\"",
+      "headline": "Why Collector Catherine Petitgas Launched Mexico’s First International Biennial",
+      "byline": "Maximilíano Durón",
+      "published": "2026-12-07T21:19:02.000Z",
+      "url": "https://www.artnews.com/art-news/news/catherine-petitgas-bienal-de-yucatan-interview-1234809625/",
+      "excerpt": "The recently opened Bienal de Yucatán aims to spotlight Merida’s art scene.",
       "links": {
         "exhibition_id": null,
         "venue_ids": [],
@@ -8257,13 +8209,178 @@
       "link_confidence": 0
     },
     {
-      "id": "article-artnews-8781914c9175",
+      "id": "article-artnews-4cfd4cb58fb6",
       "outlet": "ARTnews",
-      "headline": "Art Scammer Turned FBI Informant Tried—Unsuccessfully—to Avoid His Own Sentencing Hearing",
-      "byline": "Leigh Anne Miller",
-      "published": "2026-12-04T18:52:52.000Z",
-      "url": "https://www.artnews.com/art-news/news/leslie-roberts-warhol-art-crime-miami-skipped-sentencing-1234809216/",
-      "excerpt": "Leslie Roberts was sentenced to nearly four years in prison for selling more than $6 million in fake Warhols from his Miami gallery.",
+      "headline": "Claire Tabouret’s Stained-Glass Windows for Notre-Dame Are Finally Here",
+      "byline": "Devorah Lauter",
+      "published": "2026-12-07T20:11:10.000Z",
+      "url": "https://www.artnews.com/art-news/reviews/notre-dame-stained-glass-windows-claire-tabouret-unveiled-1234809543/",
+      "excerpt": "The controversial windows, bursting with joyful color, are still the subject of ongoing lawsuits.",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
+    {
+      "id": "article-artnews-bb6a16285f7d",
+      "outlet": "ARTnews",
+      "headline": "Phillips Stages Priciest U.S. Watch Auction Ever, at $110.1 M., Led by an F.P.Journe That Fetched $8.8 M.",
+      "byline": "Brian Boucher",
+      "published": "2026-12-07T19:15:36.000Z",
+      "url": "https://www.artnews.com/art-news/market/phillips-stages-priciest-watch-auction-ever-1234809516/",
+      "excerpt": "The sale was the house’s second nine-figure total, the highest in the history of auctions for timepieces.",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
+    {
+      "id": "article-artnews-cb3ae58754ef",
+      "outlet": "ARTnews",
+      "headline": "La Monte Young, ‘American Mystic’ Who Masterminded Minimalist Music, Dies at 91",
+      "byline": "Andy Battaglia",
+      "published": "2026-12-07T18:51:42.000Z",
+      "url": "https://www.artnews.com/art-news/news/la-monte-young-composer-dead-1234809531/",
+      "excerpt": "His work with long, sustained tones can reconfigure conceptions of time.",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
+    {
+      "id": "article-artnews-372da97555e8",
+      "outlet": "ARTnews",
+      "headline": "Vandal Scratches Baroque Painting with Key at Italian Museum",
+      "byline": "Anne Doran",
+      "published": "2026-12-07T18:39:07.000Z",
+      "url": "https://www.artnews.com/art-news/news/vandal-damages-17th-century-baroque-painting-bologna-museum-1234809507/",
+      "excerpt": "The Guido Reni painting is insured at $1.3 million.",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
+    {
+      "id": "article-artnews-5308e2d9f6f0",
+      "outlet": "ARTnews",
+      "headline": "Ex-Christie’s Head Guillaume Cerutti Reportedly Got a $5.7 M. Payout On His Way Out the Door",
+      "byline": "Brian Boucher",
+      "published": "2026-12-07T17:20:04.000Z",
+      "url": "https://www.artnews.com/art-news/news/christies-guillaume-cerutti-payout-1234809470/",
+      "excerpt": "The payment is called a “service recognition” payment as “compensation for loss of office.”",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
+    {
+      "id": "article-artnews-ec3a106e4b62",
+      "outlet": "ARTnews",
+      "headline": "Nan Goldin Calls Gaza Disclaimer at New London Exhibition ‘Outrageous and Unnecessary’",
+      "byline": "Harrison Jacobs",
+      "published": "2026-12-07T17:09:46.000Z",
+      "url": "https://www.artnews.com/art-news/news/nan-goldin-gaza-disclaimer-southbank-centre-exhibition-outrageous-1234809466/",
+      "excerpt": "In an interview, Goldin called the sign \"outrageous and unnecessary.\"",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
+    {
+      "id": "article-the-art-newspaper-578c4039d008",
+      "outlet": "The Art Newspaper",
+      "headline": "‘A kick in the gut for democracy’: opponents of new US permitting law decry risks for historic and cultural sites",
+      "byline": "Emma Cieslik",
+      "published": "2026-12-07T21:53:29.000Z",
+      "url": "https://www.theartnewspaper.com/2026/12/07/trump-congress-bipartisan-american-affordability-jobs-act-passage-reactions",
+      "excerpt": "The Bipartisan American Affordability and Jobs Act, which passed in congress with bipartisan support and was signed into law by Trump, weakens safeguards for cultural heritage sites, tribal nations, wildlife and more",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
+    {
+      "id": "article-the-art-newspaper-c8b4b4701d10",
+      "outlet": "The Art Newspaper",
+      "headline": "Soho House takes its art collection beyond the club",
+      "byline": "Anny Shaw",
+      "published": "2026-12-07T16:03:25.000Z",
+      "url": "https://www.theartnewspaper.com/2026/12/07/soho-house-takes-its-art-collection-beyond-the-club",
+      "excerpt": "With around 11,000 works by 3,500 artists, the private members’ group is increasingly lending to museums and plans exhibitions of its own",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
+    {
+      "id": "article-the-art-newspaper-365f663b37c3",
+      "outlet": "The Art Newspaper",
+      "headline": "Former Christie’s chief executive received £4.4m severance package, filings show",
+      "byline": "Anna Brady",
+      "published": "2026-12-07T13:14:46.000Z",
+      "url": "https://www.theartnewspaper.com/2026/12/07/how-much-did-christies-pay-out-guillaume-cerutti",
+      "excerpt": "Guillame Cerutti received the sum “compensation for loss of office”, following his departure from the auction house",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
+    {
+      "id": "article-the-art-newspaper-b38debd229e4",
+      "outlet": "The Art Newspaper",
+      "headline": "Nan Goldin calls disclaimer outside Gaza film in Hayward exhibition ‘outrageous and unnecessary’",
+      "byline": "Gareth Harris",
+      "published": "2026-12-07T12:52:01.000Z",
+      "url": "https://www.theartnewspaper.com/2026/12/07/nan-goldin-calls-disclaimer-outside-gaza-film-in-hayward-exhibition-unnecessary",
+      "excerpt": "Wall text outside the film installation states that “the views expressed and statements in this film are those of the artist” and “do not represent the views and opinions” of the London institution",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
+    {
+      "id": "article-the-art-newspaper-f3e43bb23561",
+      "outlet": "The Art Newspaper",
+      "headline": "After 20 years in the making, Guggenheim Abu Dhabi aims to change art history’s canon",
+      "byline": "Melissa Gronlund",
+      "published": "2026-12-07T11:00:00.000Z",
+      "url": "https://www.theartnewspaper.com/2026/12/07/after-20-years-in-the-making-guggenheim-abu-dhabi-aims-to-change-art-historys-canon",
+      "excerpt": "Since its inception, the museum’s cultural context has shifted amid growing population and tourism",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [],
+        "artist_names": []
+      },
+      "link_confidence": 0
+    },
+    {
+      "id": "article-the-art-newspaper-bd0fe513552c",
+      "outlet": "The Art Newspaper",
+      "headline": "Germany returns prehistoric cave artefacts looted from Greece during Second World War",
+      "byline": "Catherine Hickley",
+      "published": "2026-12-07T10:55:22.000Z",
+      "url": "https://www.theartnewspaper.com/2026/12/07/german-state-returns-prehistoric-cave-artefacts-looted-from-greece-during-second-world-war",
+      "excerpt": "The finds, discovered during an inventory of the collections of the State Museum of Prehistory in Halle, shed light on human life in Greece during the Paleolithic era",
       "links": {
         "exhibition_id": null,
         "venue_ids": [],
@@ -9007,66 +9124,6 @@
       "link_confidence": 0
     },
     {
-      "id": "article-the-art-newspaper-c9bd84d0795d",
-      "outlet": "The Art Newspaper",
-      "headline": "The Bass takes visitors back to school",
-      "byline": "Adam Schrader",
-      "published": "2026-12-02T00:14:44.000Z",
-      "url": "https://www.theartnewspaper.com/2026/12/01/the-bass-takes-visitors-back-to-school",
-      "excerpt": "Amalia Pica has turned a former Miami Beach library rotunda into a chalkboard for visitors",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [],
-        "artist_names": []
-      },
-      "link_confidence": 0
-    },
-    {
-      "id": "article-the-art-newspaper-7ea66c9d0ab0",
-      "outlet": "The Art Newspaper",
-      "headline": "Curator Karen Grimson explores Miami’s hidden work by Ana Mendieta",
-      "byline": "Douglas Markowitz",
-      "published": "2026-12-01T22:22:51.000Z",
-      "url": "https://www.theartnewspaper.com/2026/12/01/curator-karen-grimson-explores-miamis-hidden-work-by-ana-mendieta",
-      "excerpt": "The curator and head of the Design District’s arts programme discusses a unique piece left behind by the late artist in Little Havana—and why it is challenging",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [],
-        "artist_names": []
-      },
-      "link_confidence": 0
-    },
-    {
-      "id": "article-the-art-newspaper-1d7375b475d4",
-      "outlet": "The Art Newspaper",
-      "headline": "‘The sea has always scared me’ : Edison Peñafiel's installation at Locust Projects immerses visitors in a perilous migratory journey",
-      "byline": "Carmen F. de Terenzio",
-      "published": "2026-12-01T22:18:13.000Z",
-      "url": "https://www.theartnewspaper.com/2026/12/01/the-sea-has-always-scared-me-edison-penafiels-installation-at-locust-projects-immerses-visitors-in-a-perilous-migratory-journey",
-      "excerpt": "The Miami-based artist’s installation at Locust Projects originally addressed the Mediterranean migrant crisis, but in South Florida it resonates with different patterns of movement and displacement",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [],
-        "artist_names": []
-      },
-      "link_confidence": 0
-    },
-    {
-      "id": "article-the-art-newspaper-dc28b9f2c31e",
-      "outlet": "The Art Newspaper",
-      "headline": "Miami chronicles a century of the city's artist-run spaces",
-      "byline": "Alexandra Martinez",
-      "published": "2026-12-01T22:13:47.000Z",
-      "url": "https://www.theartnewspaper.com/2026/12/01/miami-chronicles-a-century-of-the-citys-artist-run-spaces",
-      "excerpt": "Desur, a new non-profit in the Flagler Building, explores nearly 150 independent spaces",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [],
-        "artist_names": []
-      },
-      "link_confidence": 0
-    },
-    {
       "id": "article-contemporary-art-daily-988deace6c73",
       "outlet": "Contemporary Art Daily",
       "headline": "Announcement",
@@ -9080,6 +9137,23 @@
         "artist_names": []
       },
       "link_confidence": 0
+    },
+    {
+      "id": "article-artforum-36dba7ddfed9",
+      "outlet": "Artforum",
+      "headline": "Oakville Galleries Appoints Gaëtane Verna Executive Director",
+      "byline": "News Desk",
+      "published": "2026-12-07T19:30:37.000Z",
+      "url": "https://www.artforum.com/news/oakville-galleries-names-gaetane-verna-executive-director-1234765329/",
+      "excerpt": "Oakville Galleries, a contemporary art museum in Ontario, Canada, has named Gaëtane Verna its next executive director. She replaces Séamus Kealy, who departed the museum to become director of the Royal Hibernian Academy of Arts in Dublin in July. Verna comes to Oakville from the Wexner Center for th",
+      "links": {
+        "exhibition_id": null,
+        "venue_ids": [
+          "canada"
+        ],
+        "artist_names": []
+      },
+      "link_confidence": 0.3
     },
     {
       "id": "article-artforum-8d16d6976a34",
@@ -9152,85 +9226,17 @@
       "link_confidence": 0.3
     },
     {
-      "id": "article-artforum-9bdf1a07f1a9",
-      "outlet": "Artforum",
-      "headline": "Ming Wong Receives Singapore’s Prestigious 2026 Cultural Medallion",
-      "byline": "News Desk",
-      "published": "2026-12-03T20:36:57.000Z",
-      "url": "https://www.artforum.com/news/ming-wong-receives-singapores-2026-cultural-medallion-1234765101/",
-      "excerpt": "The National Arts Council of Singapore has named multimedia artist Ming Wong a recipient of the Cultural Medallion, the country’s highest arts award. Wong will receive up to SGD 80,000 (USD 61,900) in support of his work. According to ArtAsiaPacific, Wong, who was born in Singapore in 1971, is both ",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [
-          "47-canal"
-        ],
-        "artist_names": []
-      },
-      "link_confidence": 0.3
-    },
-    {
-      "id": "article-artforum-c24b5a454d4c",
-      "outlet": "Artforum",
-      "headline": "Brian Jungen to Represent Canada at 2028 Venice Biennale",
-      "byline": "News Desk",
-      "published": "2026-12-02T19:19:56.000Z",
-      "url": "https://www.artforum.com/news/brian-jungen-will-represent-canada-at-2028-venice-biennale-1234764978/",
-      "excerpt": "Dane-zaa artist Brian Jungen, known for transforming contemporary mass-produced goods into sculptures and installations resembling traditional artifacts, has been chosen to represent Canada at the Sixty-Second Venice Biennale, to take place April 8 through November 26, 2028. His participation was an",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [
-          "canada"
-        ],
-        "artist_names": []
-      },
-      "link_confidence": 0.3
-    },
-    {
-      "id": "article-artnews-b20e35f31b70",
+      "id": "article-artnews-7efe4ea7faf7",
       "outlet": "ARTnews",
-      "headline": "Pioneer Works Cancels Annual Book Fair Press Play As Palantir Fallout Mounts",
-      "byline": "Tessa Solomon",
-      "published": "2026-12-05T21:12:57.000Z",
-      "url": "https://www.artnews.com/art-news/news/pioneer-works-cancels-annual-book-fair-press-play-palantir-1234809433/",
-      "excerpt": "The fair was scheduled for next weekend, December 12–13.",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [
-          "pioneer-works"
-        ],
-        "artist_names": []
-      },
-      "link_confidence": 0.3
-    },
-    {
-      "id": "article-artnews-cc20d04bcc3f",
-      "outlet": "ARTnews",
-      "headline": "Pioneer Works Faces Backlash After Hosting Palantir Holiday Party",
-      "byline": "Tessa Solomon",
-      "published": "2026-12-04T19:44:34.000Z",
-      "url": "https://www.artnews.com/art-news/news/pioneer-works-palantir-holiday-party-controversy-1234809225/",
-      "excerpt": "A part-time worker has reportedly resigned in protest, and some writers and high-profile cultural workers are criticizing the rental.",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [
-          "pioneer-works"
-        ],
-        "artist_names": []
-      },
-      "link_confidence": 0.3
-    },
-    {
-      "id": "article-artnews-19d63a47eb86",
-      "outlet": "ARTnews",
-      "headline": "Every National Pavilion at the 2028 Venice Biennale Announced So Far",
+      "headline": "Billionaire Philanthropist MacKenzie Scott Gifts $1.5 M. to Another Indigenous Arts Museum",
       "byline": "Alex Greenberger",
-      "published": "2026-12-04T17:41:50.000Z",
-      "url": "https://www.artnews.com/list/art-news/news/2028-venice-biennale-national-pavilions-1234808900/",
-      "excerpt": "Whether these presentation will continue the 2026 edition’s controversies remains an open question.",
+      "published": "2026-12-07T19:28:00.000Z",
+      "url": "https://www.artnews.com/art-news/news/mackenzie-scott-tomaquag-museum-gift-1234809541/",
+      "excerpt": "She previously gave $20 million to the Heard Museum in Phoenix.",
       "links": {
         "exhibition_id": null,
         "venue_ids": [
-          "47-canal"
+          "james-fuentes"
         ],
         "artist_names": []
       },
@@ -9339,34 +9345,34 @@
       "link_confidence": 0.3
     },
     {
-      "id": "article-the-art-newspaper-874feec6f4fc",
-      "outlet": "The Art Newspaper",
-      "headline": "US congressional commission calls for creation of national Asian Pacific American museum in Washington, DC",
-      "byline": "Vanessa H Larson",
-      "published": "2026-12-02T05:05:00.000Z",
-      "url": "https://www.theartnewspaper.com/2026/12/02/congressional-committee-asian-pacific-american-museum-washington-dc-national-mall",
-      "excerpt": "The commission’s report unanimously recommends the creation of a the new museum within the Smithsonian Institution, to be located on or near the National Mall",
+      "id": "article-contemporary-art-daily-64075fb05985",
+      "outlet": "Contemporary Art Daily",
+      "headline": "Morag Keil at Galerie Oskar Weiss",
+      "byline": null,
+      "published": "2026-12-07T00:00:00.000Z",
+      "url": "https://www.contemporaryartdaily.com/project/morag-keil-at-galerie-oskar-weiss-zurich-123250?source=rss",
+      "excerpt": "November 7 – December 19, 2026",
       "links": {
         "exhibition_id": null,
         "venue_ids": [
-          "new-museum"
+          "47-canal"
         ],
         "artist_names": []
       },
       "link_confidence": 0.3
     },
     {
-      "id": "article-the-art-newspaper-d5abdd847130",
-      "outlet": "The Art Newspaper",
-      "headline": "Miami’s public school for the arts remains cutting-edge at 40",
-      "byline": "Helen Stoilas",
-      "published": "2026-12-01T22:40:44.000Z",
-      "url": "https://www.theartnewspaper.com/2026/12/01/new-world-school-40th-anniversary",
-      "excerpt": "Created in 1986, the New World School of the Arts is “almost like a laboratory”, its visual arts dean says, giving students the resources to experiment and excel",
+      "id": "article-contemporary-art-daily-3c8f063228f3",
+      "outlet": "Contemporary Art Daily",
+      "headline": "Dana DeGiulio, Michelle Grabner at Outer Space Arts",
+      "byline": null,
+      "published": "2026-12-07T00:00:00.000Z",
+      "url": "https://www.contemporaryartdaily.com/project/dana-degiulio-michelle-grabner-at-outer-space-arts-concord-124305?source=rss",
+      "excerpt": "October 3 – December 19, 2026",
       "links": {
         "exhibition_id": null,
         "venue_ids": [
-          "moma-ps1"
+          "47-canal"
         ],
         "artist_names": []
       },
@@ -9841,40 +9847,6 @@
       "published": "2026-11-21T00:00:00.000Z",
       "url": "https://www.contemporaryartdaily.com/project/miho-dohi-at-hagiwara-projects-tokyo-120905?source=rss",
       "excerpt": "October 31 – December 12, 2026",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [
-          "47-canal"
-        ],
-        "artist_names": []
-      },
-      "link_confidence": 0.3
-    },
-    {
-      "id": "article-contemporary-art-daily-e2655fa0a6a0",
-      "outlet": "Contemporary Art Daily",
-      "headline": "Mathis Gasser at Ehrlich Steinberg",
-      "byline": null,
-      "published": "2026-11-21T00:00:00.000Z",
-      "url": "https://www.contemporaryartdaily.com/project/mathis-gasser-at-ehrlich-steinberg-los-angeles-120907?source=rss",
-      "excerpt": "October 31 – December 19, 2026",
-      "links": {
-        "exhibition_id": null,
-        "venue_ids": [
-          "47-canal"
-        ],
-        "artist_names": []
-      },
-      "link_confidence": 0.3
-    },
-    {
-      "id": "article-contemporary-art-daily-2aedb3992755",
-      "outlet": "Contemporary Art Daily",
-      "headline": "Magali Reus at The Perimeter",
-      "byline": null,
-      "published": "2026-11-20T00:00:00.000Z",
-      "url": "https://www.contemporaryartdaily.com/project/magali-reus-at-the-perimeter-london-108035?source=rss",
-      "excerpt": "September 25 – December 16, 2026",
       "links": {
         "exhibition_id": null,
         "venue_ids": [
