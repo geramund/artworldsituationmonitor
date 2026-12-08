@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-08T00:57:41.630Z",
+  "generated_at": "2026-12-08T22:46:53.826Z",
   "window_days": 90,
   "events": [
     {
@@ -11940,6 +11940,100 @@
       "article_id": null,
       "payload": {
         "name": "Smack Mellon"
+      }
+    },
+    {
+      "id": "evt-mxfalj11-1",
+      "ts": "2026-12-08T22:46:53.826Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mxfalj11-2",
+      "ts": "2026-12-08T22:46:53.826Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-mxfalj11-3",
+      "ts": "2026-12-08T22:46:53.826Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-mxfalj11-4",
+      "ts": "2026-12-08T22:46:53.826Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-mxfalj11-5",
+      "ts": "2026-12-08T22:46:53.826Z",
+      "type": "ANNOUNCED",
+      "venue_id": "miguel-abreu-gallery",
+      "exhibition_id": "ex-miguel-abreu-gallery-f46ba9ec52",
+      "article_id": null,
+      "payload": {
+        "title": "Leporellos and Large-Scale Paintings"
+      }
+    },
+    {
+      "id": "evt-mxfalj11-6",
+      "ts": "2026-12-08T22:46:53.826Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-mxfalj11-9",
+      "ts": "2026-12-08T22:46:53.826Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-mxfalj11-11",
+      "ts": "2026-12-08T22:46:53.826Z",
+      "type": "ANNOUNCED",
+      "venue_id": "new-museum",
+      "exhibition_id": "ex-new-museum-14e270c995",
+      "article_id": null,
+      "payload": {
+        "title": "Franco Vaccari: Exhibition in Real Time No. 4: Leave on the walls a photographic trace of your fleeting visit"
       }
     }
   ]
