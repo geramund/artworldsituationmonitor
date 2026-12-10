@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-08T22:46:53.826Z",
+  "generated_at": "2026-12-10T01:57:15.247Z",
   "window_days": 90,
   "events": [
     {
@@ -12034,6 +12034,134 @@
       "article_id": null,
       "payload": {
         "title": "Franco Vaccari: Exhibition in Real Time No. 4: Leave on the walls a photographic trace of your fleeting visit"
+      }
+    },
+    {
+      "id": "evt-mxgwtcni-1",
+      "ts": "2026-12-10T01:57:15.247Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mxgwtcni-2",
+      "ts": "2026-12-10T01:57:15.247Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-mxgwtcni-3",
+      "ts": "2026-12-10T01:57:15.247Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-mxgwtcni-4",
+      "ts": "2026-12-10T01:57:15.247Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-mxgwtcni-5",
+      "ts": "2026-12-10T01:57:15.247Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-mxgwtcni-8",
+      "ts": "2026-12-10T01:57:15.247Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-mxgwtcni-10",
+      "ts": "2026-12-10T01:57:15.247Z",
+      "type": "ANNOUNCED",
+      "venue_id": "nahmad-contemporary",
+      "exhibition_id": "ex-nahmad-contemporary-a7443a140c",
+      "article_id": null,
+      "payload": {
+        "title": "Julien Nguyen: Works and Days"
+      }
+    },
+    {
+      "id": "evt-mxgwtcni-11",
+      "ts": "2026-12-10T01:57:15.247Z",
+      "type": "OPENED",
+      "venue_id": "new-museum",
+      "exhibition_id": "ex-new-museum-14e270c995",
+      "article_id": null,
+      "payload": {
+        "title": "Franco Vaccari: Exhibition in Real Time No. 4: Leave on the walls a photographic trace of your fleeting visit"
+      }
+    },
+    {
+      "id": "evt-mxgwtcni-12",
+      "ts": "2026-12-10T01:57:15.247Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "nicola-vassell",
+      "exhibition_id": "ex-nicola-vassell-f6152dd948",
+      "article_id": null,
+      "payload": {
+        "title": "Pam Glick",
+        "closes": "2026-12-17"
+      }
+    },
+    {
+      "id": "evt-mxgwtcni-13",
+      "ts": "2026-12-10T01:57:15.247Z",
+      "type": "ANNOUNCED",
+      "venue_id": "ortega-y-gasset",
+      "exhibition_id": "ex-ortega-y-gasset-f00b0286cb",
+      "article_id": null,
+      "payload": {
+        "title": "Main Space"
+      }
+    },
+    {
+      "id": "evt-mxgwtcni-14",
+      "ts": "2026-12-10T01:57:15.247Z",
+      "type": "ANNOUNCED",
+      "venue_id": "ortega-y-gasset",
+      "exhibition_id": "ex-ortega-y-gasset-6ea59d505e",
+      "article_id": null,
+      "payload": {
+        "title": "Leah Modigliani (Open Call 2026 Recipient)"
       }
     }
   ]
