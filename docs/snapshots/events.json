@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-10T01:57:15.247Z",
+  "generated_at": "2026-12-12T04:45:57.571Z",
   "window_days": 90,
   "events": [
     {
@@ -12162,6 +12162,419 @@
       "article_id": null,
       "payload": {
         "title": "Leah Modigliani (Open Call 2026 Recipient)"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-1",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSED",
+      "venue_id": "alexander-gray",
+      "exhibition_id": "ex-alexander-gray-d90ecb12b9",
+      "article_id": null,
+      "payload": {
+        "title": "Steve Locke: I said what I said"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-2",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "andrew-edlin",
+      "exhibition_id": "ex-andrew-edlin-18f776f1d2",
+      "article_id": null,
+      "payload": {
+        "title": "Beverly Buchanan: Ruination and Regeneration",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-3",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "andrew-kreps",
+      "exhibition_id": "ex-andrew-kreps-9e71000ff0",
+      "article_id": null,
+      "payload": {
+        "title": "HEITOR DOS PRAZERES",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-4",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "ANNOUNCED",
+      "venue_id": "andrew-kreps",
+      "exhibition_id": "ex-andrew-kreps-5d6a260840",
+      "article_id": null,
+      "payload": {
+        "title": "Ed Rossbach"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-5",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "ANNOUNCED",
+      "venue_id": "andrew-kreps",
+      "exhibition_id": "ex-andrew-kreps-ef7c319c97",
+      "article_id": null,
+      "payload": {
+        "title": "Raymond Saunders"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-6",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "bortolami",
+      "exhibition_id": "ex-bortolami-3276ee219a",
+      "article_id": null,
+      "payload": {
+        "title": "As a moment and as an accumulation",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-7",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "bortolami",
+      "exhibition_id": "ex-bortolami-bf733f873a",
+      "article_id": null,
+      "payload": {
+        "title": "#35",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-8",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "broadway",
+      "exhibition_id": "ex-broadway-734ba96ff7",
+      "article_id": null,
+      "payload": {
+        "title": "John Riepenhoff",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-9",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-10",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "canada",
+      "exhibition_id": "ex-canada-c5453f95dd",
+      "article_id": null,
+      "payload": {
+        "title": "Paintings for People",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-11",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "canada",
+      "exhibition_id": "ex-canada-22c20e127d",
+      "article_id": null,
+      "payload": {
+        "title": "Good Light",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-12",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "company-gallery",
+      "exhibition_id": "ex-company-gallery-2ea0dc27c2",
+      "article_id": null,
+      "payload": {
+        "title": "Evening was blue ",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-13",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "company-gallery",
+      "exhibition_id": "ex-company-gallery-36bd425750",
+      "article_id": null,
+      "payload": {
+        "title": "The Sword, the Horse, and the Silence",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-14",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "entrance",
+      "exhibition_id": "ex-entrance-8eef2ef323",
+      "article_id": null,
+      "payload": {
+        "title": "Bathing by moonlight",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-15",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "galerie-lelong",
+      "exhibition_id": "ex-galerie-lelong-f8df0af512",
+      "article_id": null,
+      "payload": {
+        "title": "Mildred Thompson: Cosmos Calling",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-16",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "ANNOUNCED",
+      "venue_id": "galerie-lelong",
+      "exhibition_id": "ex-galerie-lelong-d2f5faebba",
+      "article_id": null,
+      "payload": {
+        "title": "Alice Trumbull Mason: first returns last"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-17",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-18",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "jack-shainman",
+      "exhibition_id": "ex-jack-shainman-8af2a6812b",
+      "article_id": null,
+      "payload": {
+        "title": "Donyel Ivy-Royal: By the time the rain comes, we will be home",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-19",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "luhring-augustine",
+      "exhibition_id": "ex-luhring-augustine-34926b1e82",
+      "article_id": null,
+      "payload": {
+        "title": "Jason Moran",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-20",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-21",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-22",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-25",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-27",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "ANNOUNCED",
+      "venue_id": "nicelle-beauchene",
+      "exhibition_id": "ex-nicelle-beauchene-236bd73eac",
+      "article_id": null,
+      "payload": {
+        "title": "On Cooperation"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-28",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "pace-chelsea",
+      "exhibition_id": "ex-pace-chelsea-cd28a80545",
+      "article_id": null,
+      "payload": {
+        "title": "the year of mud",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-29",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "paula-cooper",
+      "exhibition_id": "ex-paula-cooper-e3219e0ae5",
+      "article_id": null,
+      "payload": {
+        "title": "Claes Oldenburg",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfki-30",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSED",
+      "venue_id": "paula-cooper",
+      "exhibition_id": "ex-paula-cooper-1ea33cd1d0",
+      "article_id": null,
+      "payload": {
+        "title": "Art is for the Spirit"
+      }
+    },
+    {
+      "id": "evt-mxjxqfkj-31",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "ppow",
+      "exhibition_id": "ex-ppow-8dc5590097",
+      "article_id": null,
+      "payload": {
+        "title": "Adam Putnam",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfkj-32",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "ppow",
+      "exhibition_id": "ex-ppow-d92f71b569",
+      "article_id": null,
+      "payload": {
+        "title": "Grace Carney",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfkj-33",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "ANNOUNCED",
+      "venue_id": "underdonk",
+      "exhibition_id": "ex-underdonk-069a4c884e",
+      "article_id": null,
+      "payload": {
+        "title": "Every path resembles every other path"
+      }
+    },
+    {
+      "id": "evt-mxjxqfkj-34",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "white-columns",
+      "exhibition_id": "ex-white-columns-b9419ca7ec",
+      "article_id": null,
+      "payload": {
+        "title": "SATELLITES ARE OUT TONIGHT",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfkj-35",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "white-columns",
+      "exhibition_id": "ex-white-columns-08ed831b40",
+      "article_id": null,
+      "payload": {
+        "title": "Re-Assembled",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfkj-36",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "white-columns",
+      "exhibition_id": "ex-white-columns-700367beac",
+      "article_id": null,
+      "payload": {
+        "title": "SHOP: Artists Who Do Shirts",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfkj-37",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "yancey-richardson",
+      "exhibition_id": "ex-yancey-richardson-b13240741b",
+      "article_id": null,
+      "payload": {
+        "title": "Karen Gunderson",
+        "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxjxqfkj-38",
+      "ts": "2026-12-12T04:45:57.571Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "yancey-richardson",
+      "exhibition_id": "ex-yancey-richardson-9746a56b3c",
+      "article_id": null,
+      "payload": {
+        "title": "Sharon Core",
+        "closes": "2026-12-19"
       }
     }
   ]
