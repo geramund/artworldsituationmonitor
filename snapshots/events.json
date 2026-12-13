@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-12T04:45:57.571Z",
+  "generated_at": "2026-12-13T03:31:08.971Z",
   "window_days": 90,
   "events": [
     {
@@ -12575,6 +12575,213 @@
       "payload": {
         "title": "Sharon Core",
         "closes": "2026-12-19"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-1",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "CLOSED",
+      "venue_id": "air-gallery",
+      "exhibition_id": "ex-air-gallery-9979d3d26b",
+      "article_id": null,
+      "payload": {
+        "title": "Invasive Thoughts (Mothers and Monsters)"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-2",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "CLOSED",
+      "venue_id": "air-gallery",
+      "exhibition_id": "ex-air-gallery-e130904974",
+      "article_id": null,
+      "payload": {
+        "title": "Paper Doll"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-3",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "CLOSED",
+      "venue_id": "air-gallery",
+      "exhibition_id": "ex-air-gallery-16291bd3cf",
+      "article_id": null,
+      "payload": {
+        "title": "A Cathedral Inside"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-4",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "ANNOUNCED",
+      "venue_id": "alexander-gray",
+      "exhibition_id": "ex-alexander-gray-6ec9ecdc8c",
+      "article_id": null,
+      "payload": {
+        "title": "Luis Camnitzer: A Perfect Circular Horizon"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-5",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "amos-eno",
+      "exhibition_id": "ex-amos-eno-b8197a498c",
+      "article_id": null,
+      "payload": {
+        "title": "Material / Immaterial",
+        "closes": "2026-12-20"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-6",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "amos-eno",
+      "exhibition_id": "ex-amos-eno-8b373c182c",
+      "article_id": null,
+      "payload": {
+        "title": "Systems of Being",
+        "closes": "2026-12-20"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-7",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-8",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "CLOSED",
+      "venue_id": "culture-lab-lic",
+      "exhibition_id": "ex-culture-lab-lic-511bd006e6",
+      "article_id": null,
+      "payload": {
+        "title": "Off the Wall 2026"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-9",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-10",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-11",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-12",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-15",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-17",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "OPENED",
+      "venue_id": "tiger-strikes-asteroid",
+      "exhibition_id": "ex-tiger-strikes-asteroid-df17728c29",
+      "article_id": null,
+      "payload": {
+        "title": "End-of-year Fundraiser"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-18",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "CLOSED",
+      "venue_id": "transmitter",
+      "exhibition_id": "ex-transmitter-db3e789dc5",
+      "article_id": null,
+      "payload": {
+        "title": "TRANSMITTER"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-19",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "underdonk",
+      "exhibition_id": "ex-underdonk-4e512fa5c6",
+      "article_id": null,
+      "payload": {
+        "title": "Winter wUnderdonk",
+        "closes": "2026-12-20"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-20",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "VENUE_DARK",
+      "venue_id": "bric",
+      "exhibition_id": null,
+      "article_id": null,
+      "payload": {
+        "name": "BRIC"
+      }
+    },
+    {
+      "id": "evt-mxlai1ut-21",
+      "ts": "2026-12-13T03:31:08.971Z",
+      "type": "VENUE_DARK",
+      "venue_id": "david-zwirner-chelsea",
+      "exhibition_id": null,
+      "article_id": null,
+      "payload": {
+        "name": "David Zwirner (Chelsea)"
       }
     }
   ]
