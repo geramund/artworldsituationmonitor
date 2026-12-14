@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-13T03:31:08.971Z",
+  "generated_at": "2026-12-14T02:53:56.714Z",
   "window_days": 90,
   "events": [
     {
@@ -12782,6 +12782,122 @@
       "article_id": null,
       "payload": {
         "name": "David Zwirner (Chelsea)"
+      }
+    },
+    {
+      "id": "evt-mxmolrj2-1",
+      "ts": "2026-12-14T02:53:56.714Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mxmolrj2-2",
+      "ts": "2026-12-14T02:53:56.714Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-mxmolrj2-3",
+      "ts": "2026-12-14T02:53:56.714Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-mxmolrj2-4",
+      "ts": "2026-12-14T02:53:56.714Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-mxmolrj2-5",
+      "ts": "2026-12-14T02:53:56.714Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-mxmolrj2-8",
+      "ts": "2026-12-14T02:53:56.714Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-mxmolrj2-10",
+      "ts": "2026-12-14T02:53:56.714Z",
+      "type": "CLOSED",
+      "venue_id": "storefront-for-art-and-architecture",
+      "exhibition_id": "ex-storefront-for-art-and-architecture-4bce0edbc6",
+      "article_id": null,
+      "payload": {
+        "title": "The Biography of a Building: Runik’s House of Culture by Hajde! Foundation and Petrit Halilaj with Ars Atelie"
+      }
+    },
+    {
+      "id": "evt-mxmolrj2-11",
+      "ts": "2026-12-14T02:53:56.714Z",
+      "type": "VENUE_DARK",
+      "venue_id": "air-gallery",
+      "exhibition_id": null,
+      "article_id": null,
+      "payload": {
+        "name": "A.I.R. Gallery"
+      }
+    },
+    {
+      "id": "evt-mxmolrj2-12",
+      "ts": "2026-12-14T02:53:56.714Z",
+      "type": "VENUE_DARK",
+      "venue_id": "culture-lab-lic",
+      "exhibition_id": null,
+      "article_id": null,
+      "payload": {
+        "name": "Culture Lab LIC"
+      }
+    },
+    {
+      "id": "evt-mxmolrj2-13",
+      "ts": "2026-12-14T02:53:56.714Z",
+      "type": "VENUE_DARK",
+      "venue_id": "transmitter",
+      "exhibition_id": null,
+      "article_id": null,
+      "payload": {
+        "name": "Transmitter"
       }
     }
   ]
