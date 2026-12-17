@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-16T20:34:11.142Z",
+  "generated_at": "2026-12-17T17:26:30.065Z",
   "window_days": 90,
   "events": [
     {
@@ -13169,6 +13169,113 @@
       "article_id": null,
       "payload": {
         "title": "Cut Me Up Magazine: The Fabric of the Just City"
+      }
+    },
+    {
+      "id": "evt-mxru53pi-1",
+      "ts": "2026-12-17T17:26:30.065Z",
+      "type": "OPENED",
+      "venue_id": "andrew-edlin",
+      "exhibition_id": "ex-andrew-edlin-18f776f1d2",
+      "article_id": null,
+      "payload": {
+        "title": "Beverly Buchanan: Ruination and Regeneration"
+      }
+    },
+    {
+      "id": "evt-mxru53pi-2",
+      "ts": "2026-12-17T17:26:30.065Z",
+      "type": "EXTENDED",
+      "venue_id": "andrew-edlin",
+      "exhibition_id": "ex-andrew-edlin-18f776f1d2",
+      "article_id": null,
+      "payload": {
+        "title": "Beverly Buchanan: Ruination and Regeneration",
+        "was": "2026-12-19",
+        "now": "2027-01-16"
+      }
+    },
+    {
+      "id": "evt-mxru53pi-3",
+      "ts": "2026-12-17T17:26:30.065Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mxru53pi-4",
+      "ts": "2026-12-17T17:26:30.065Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-mxru53pi-5",
+      "ts": "2026-12-17T17:26:30.065Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-mxru53pi-6",
+      "ts": "2026-12-17T17:26:30.065Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-mxru53pi-7",
+      "ts": "2026-12-17T17:26:30.065Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-mxru53pi-10",
+      "ts": "2026-12-17T17:26:30.065Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-mxru53pi-12",
+      "ts": "2026-12-17T17:26:30.065Z",
+      "type": "CLOSED",
+      "venue_id": "nicola-vassell",
+      "exhibition_id": "ex-nicola-vassell-f6152dd948",
+      "article_id": null,
+      "payload": {
+        "title": "Pam Glick"
       }
     }
   ]
