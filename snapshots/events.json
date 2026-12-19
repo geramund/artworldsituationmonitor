@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T17:26:30.065Z",
+  "generated_at": "2026-12-19T16:14:50.165Z",
   "window_days": 90,
   "events": [
     {
@@ -13276,6 +13276,401 @@
       "article_id": null,
       "payload": {
         "title": "Pam Glick"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-1",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "andrew-kreps",
+      "exhibition_id": "ex-andrew-kreps-9e71000ff0",
+      "article_id": null,
+      "payload": {
+        "title": "HEITOR DOS PRAZERES"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-2",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "ANNOUNCED",
+      "venue_id": "bortolami",
+      "exhibition_id": "ex-bortolami-dfe3660b2f",
+      "article_id": null,
+      "payload": {
+        "title": "Verifiche"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-3",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "ANNOUNCED",
+      "venue_id": "bortolami",
+      "exhibition_id": "ex-bortolami-fc6d825440",
+      "article_id": null,
+      "payload": {
+        "title": "WRETCHED EXCESS"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-4",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "bortolami",
+      "exhibition_id": "ex-bortolami-3276ee219a",
+      "article_id": null,
+      "payload": {
+        "title": "As a moment and as an accumulation"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-5",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "bortolami",
+      "exhibition_id": "ex-bortolami-bf733f873a",
+      "article_id": null,
+      "payload": {
+        "title": "#35"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-6",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "broadway",
+      "exhibition_id": "ex-broadway-734ba96ff7",
+      "article_id": null,
+      "payload": {
+        "title": "John Riepenhoff"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-7",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-8",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "canada",
+      "exhibition_id": "ex-canada-c5453f95dd",
+      "article_id": null,
+      "payload": {
+        "title": "Paintings for People"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-9",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "canada",
+      "exhibition_id": "ex-canada-22c20e127d",
+      "article_id": null,
+      "payload": {
+        "title": "Good Light"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-10",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "company-gallery",
+      "exhibition_id": "ex-company-gallery-2ea0dc27c2",
+      "article_id": null,
+      "payload": {
+        "title": "Evening was blue "
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-11",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "company-gallery",
+      "exhibition_id": "ex-company-gallery-36bd425750",
+      "article_id": null,
+      "payload": {
+        "title": "The Sword, the Horse, and the Silence"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-12",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "entrance",
+      "exhibition_id": "ex-entrance-8eef2ef323",
+      "article_id": null,
+      "payload": {
+        "title": "Bathing by moonlight"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-13",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "galerie-lelong",
+      "exhibition_id": "ex-galerie-lelong-f8df0af512",
+      "article_id": null,
+      "payload": {
+        "title": "Mildred Thompson: Cosmos Calling"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-14",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-15",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "jack-shainman",
+      "exhibition_id": "ex-jack-shainman-8af2a6812b",
+      "article_id": null,
+      "payload": {
+        "title": "Donyel Ivy-Royal: By the time the rain comes, we will be home"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-16",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "EXTENDED",
+      "venue_id": "jeffrey-deitch",
+      "exhibition_id": "ex-jeffrey-deitch-d0bf21a22d",
+      "article_id": null,
+      "payload": {
+        "title": "Isaac Escoto: 3AM Eternal",
+        "was": "2027-01-16",
+        "now": "2027-01-30"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-17",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "EXTENDED",
+      "venue_id": "jeffrey-deitch",
+      "exhibition_id": "ex-jeffrey-deitch-4bc538f74d",
+      "article_id": null,
+      "payload": {
+        "title": "Michael Alvarez: I See You",
+        "was": "2027-01-16",
+        "now": "2027-01-30"
+      }
+    },
+    {
+      "id": "evt-mxumeuzy-18",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "luhring-augustine",
+      "exhibition_id": "ex-luhring-augustine-34926b1e82",
+      "article_id": null,
+      "payload": {
+        "title": "Jason Moran"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-19",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-20",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-21",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-24",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-26",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "ANNOUNCED",
+      "venue_id": "nicola-vassell",
+      "exhibition_id": "ex-nicola-vassell-c3e0d7e58d",
+      "article_id": null,
+      "payload": {
+        "title": "Julia Chiang"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-27",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "pace-chelsea",
+      "exhibition_id": "ex-pace-chelsea-cd28a80545",
+      "article_id": null,
+      "payload": {
+        "title": "the year of mud"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-28",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "pace-chelsea",
+      "exhibition_id": "ex-pace-chelsea-937756ffdd",
+      "article_id": null,
+      "payload": {
+        "title": "Boxes and Reconstructions"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-29",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "ppow",
+      "exhibition_id": "ex-ppow-8dc5590097",
+      "article_id": null,
+      "payload": {
+        "title": "Adam Putnam"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-30",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "ppow",
+      "exhibition_id": "ex-ppow-d92f71b569",
+      "article_id": null,
+      "payload": {
+        "title": "Grace Carney"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-31",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "ANNOUNCED",
+      "venue_id": "ppow",
+      "exhibition_id": "ex-ppow-8a4ee66bd3",
+      "article_id": null,
+      "payload": {
+        "title": "Portia Munson"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-32",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "white-columns",
+      "exhibition_id": "ex-white-columns-b9419ca7ec",
+      "article_id": null,
+      "payload": {
+        "title": "SATELLITES ARE OUT TONIGHT"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-33",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "white-columns",
+      "exhibition_id": "ex-white-columns-08ed831b40",
+      "article_id": null,
+      "payload": {
+        "title": "Re-Assembled"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-34",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "white-columns",
+      "exhibition_id": "ex-white-columns-700367beac",
+      "article_id": null,
+      "payload": {
+        "title": "SHOP: Artists Who Do Shirts"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-35",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "yancey-richardson",
+      "exhibition_id": "ex-yancey-richardson-b13240741b",
+      "article_id": null,
+      "payload": {
+        "title": "Karen Gunderson"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-36",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "CLOSED",
+      "venue_id": "yancey-richardson",
+      "exhibition_id": "ex-yancey-richardson-9746a56b3c",
+      "article_id": null,
+      "payload": {
+        "title": "Sharon Core"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-37",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "ANNOUNCED",
+      "venue_id": "yancey-richardson",
+      "exhibition_id": "ex-yancey-richardson-e7adb06096",
+      "article_id": null,
+      "payload": {
+        "title": "Omar Barquet"
+      }
+    },
+    {
+      "id": "evt-mxumeuzz-38",
+      "ts": "2026-12-19T16:14:50.165Z",
+      "type": "ANNOUNCED",
+      "venue_id": "yancey-richardson",
+      "exhibition_id": "ex-yancey-richardson-dd8539b7cf",
+      "article_id": null,
+      "payload": {
+        "title": "Mary Lum"
       }
     }
   ]
