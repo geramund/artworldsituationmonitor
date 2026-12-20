@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T16:14:50.165Z",
+  "generated_at": "2026-12-20T16:30:25.125Z",
   "window_days": 90,
   "events": [
     {
@@ -13671,6 +13671,201 @@
       "article_id": null,
       "payload": {
         "title": "Mary Lum"
+      }
+    },
+    {
+      "id": "evt-mxw2enz1-1",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "CLOSED",
+      "venue_id": "amos-eno",
+      "exhibition_id": "ex-amos-eno-b8197a498c",
+      "article_id": null,
+      "payload": {
+        "title": "Material / Immaterial"
+      }
+    },
+    {
+      "id": "evt-mxw2enz1-2",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "CLOSED",
+      "venue_id": "amos-eno",
+      "exhibition_id": "ex-amos-eno-8b373c182c",
+      "article_id": null,
+      "payload": {
+        "title": "Systems of Being"
+      }
+    },
+    {
+      "id": "evt-mxw2enz1-3",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "ANNOUNCED",
+      "venue_id": "andrew-edlin",
+      "exhibition_id": "ex-andrew-edlin-09d1357e98",
+      "article_id": null,
+      "payload": {
+        "title": "Francis Palanc"
+      }
+    },
+    {
+      "id": "evt-mxw2enz1-4",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mxw2enz1-5",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-mxw2enz1-6",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-mxw2enz1-7",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-mxw2enz1-8",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-mxw2enz1-11",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-mxw2enz2-13",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "CLOSED",
+      "venue_id": "underdonk",
+      "exhibition_id": "ex-underdonk-4e512fa5c6",
+      "article_id": null,
+      "payload": {
+        "title": "Winter wUnderdonk"
+      }
+    },
+    {
+      "id": "evt-mxw2enz2-14",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "EXTENDED",
+      "venue_id": "yancey-richardson",
+      "exhibition_id": "ex-yancey-richardson-e7adb06096",
+      "article_id": null,
+      "payload": {
+        "title": "Omar Barquet",
+        "was": "2027-01-27",
+        "now": "2027-02-27"
+      }
+    },
+    {
+      "id": "evt-mxw2enz2-15",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "VENUE_DARK",
+      "venue_id": "broadway",
+      "exhibition_id": null,
+      "article_id": null,
+      "payload": {
+        "name": "Broadway Gallery"
+      }
+    },
+    {
+      "id": "evt-mxw2enz2-16",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "VENUE_DARK",
+      "venue_id": "entrance",
+      "exhibition_id": null,
+      "article_id": null,
+      "payload": {
+        "name": "Entrance"
+      }
+    },
+    {
+      "id": "evt-mxw2enz2-17",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "VENUE_DARK",
+      "venue_id": "jack-shainman",
+      "exhibition_id": null,
+      "article_id": null,
+      "payload": {
+        "name": "Jack Shainman Gallery"
+      }
+    },
+    {
+      "id": "evt-mxw2enz2-18",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "VENUE_DARK",
+      "venue_id": "norr-cohan",
+      "exhibition_id": null,
+      "article_id": null,
+      "payload": {
+        "name": "Norr Cohan"
+      }
+    },
+    {
+      "id": "evt-mxw2enz2-19",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "VENUE_DARK",
+      "venue_id": "paula-cooper",
+      "exhibition_id": null,
+      "article_id": null,
+      "payload": {
+        "name": "Paula Cooper Gallery"
+      }
+    },
+    {
+      "id": "evt-mxw2enz2-20",
+      "ts": "2026-12-20T16:30:25.125Z",
+      "type": "VENUE_DARK",
+      "venue_id": "white-columns",
+      "exhibition_id": null,
+      "article_id": null,
+      "payload": {
+        "name": "White Columns"
       }
     }
   ]
