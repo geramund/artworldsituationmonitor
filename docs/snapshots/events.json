@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-20T16:30:25.125Z",
+  "generated_at": "2026-12-21T20:34:37.212Z",
   "window_days": 90,
   "events": [
     {
@@ -13866,6 +13866,147 @@
       "article_id": null,
       "payload": {
         "name": "White Columns"
+      }
+    },
+    {
+      "id": "evt-mxxqlm49-1",
+      "ts": "2026-12-21T20:34:37.212Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mxxqlm49-2",
+      "ts": "2026-12-21T20:34:37.212Z",
+      "type": "ANNOUNCED",
+      "venue_id": "entrance",
+      "exhibition_id": "ex-entrance-96c2d586bd",
+      "article_id": null,
+      "payload": {
+        "title": "A group exhibition"
+      }
+    },
+    {
+      "id": "evt-mxxqlm49-3",
+      "ts": "2026-12-21T20:34:37.212Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-mxxqlm49-4",
+      "ts": "2026-12-21T20:34:37.212Z",
+      "type": "ANNOUNCED",
+      "venue_id": "jack-shainman",
+      "exhibition_id": "ex-jack-shainman-bd3b626e22",
+      "article_id": null,
+      "payload": {
+        "title": "El Anatsui"
+      }
+    },
+    {
+      "id": "evt-mxxqlm4a-5",
+      "ts": "2026-12-21T20:34:37.212Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-mxxqlm4a-6",
+      "ts": "2026-12-21T20:34:37.212Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-mxxqlm4a-7",
+      "ts": "2026-12-21T20:34:37.212Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-mxxqlm4a-10",
+      "ts": "2026-12-21T20:34:37.212Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-mxxqlm4a-12",
+      "ts": "2026-12-21T20:34:37.212Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "sculpturecenter",
+      "exhibition_id": "ex-sculpturecenter-de12c32f7e",
+      "article_id": null,
+      "payload": {
+        "title": "Aziz Hazara: Coming Home",
+        "closes": "2026-12-28"
+      }
+    },
+    {
+      "id": "evt-mxxqlm4a-13",
+      "ts": "2026-12-21T20:34:37.212Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "sculpturecenter",
+      "exhibition_id": "ex-sculpturecenter-bd908d11f1",
+      "article_id": null,
+      "payload": {
+        "title": "Cevdet Erek: Americas",
+        "closes": "2026-12-28"
+      }
+    },
+    {
+      "id": "evt-mxxqlm4a-14",
+      "ts": "2026-12-21T20:34:37.212Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "sculpturecenter",
+      "exhibition_id": "ex-sculpturecenter-75a4686bd5",
+      "article_id": null,
+      "payload": {
+        "title": "Yining Fei: Feral Sediment",
+        "closes": "2026-12-28"
+      }
+    },
+    {
+      "id": "evt-mxxqlm4a-15",
+      "ts": "2026-12-21T20:34:37.212Z",
+      "type": "VENUE_DARK",
+      "venue_id": "amos-eno",
+      "exhibition_id": null,
+      "article_id": null,
+      "payload": {
+        "name": "Amos Eno Gallery"
       }
     }
   ]
