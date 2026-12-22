@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-21T20:34:37.212Z",
+  "generated_at": "2026-12-22T18:29:47.189Z",
   "window_days": 90,
   "events": [
     {
@@ -14007,6 +14007,100 @@
       "article_id": null,
       "payload": {
         "name": "Amos Eno Gallery"
+      }
+    },
+    {
+      "id": "evt-mxz1nilr-1",
+      "ts": "2026-12-22T18:29:47.189Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-mxz1nilr-2",
+      "ts": "2026-12-22T18:29:47.189Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-mxz1nilr-3",
+      "ts": "2026-12-22T18:29:47.189Z",
+      "type": "ANNOUNCED",
+      "venue_id": "jack-shainman",
+      "exhibition_id": "ex-jack-shainman-0c2c944abe",
+      "article_id": null,
+      "payload": {
+        "title": "El Anatsui"
+      }
+    },
+    {
+      "id": "evt-mxz1nilr-4",
+      "ts": "2026-12-22T18:29:47.189Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-mxz1nilr-5",
+      "ts": "2026-12-22T18:29:47.189Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-mxz1nilr-6",
+      "ts": "2026-12-22T18:29:47.189Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-mxz1nilr-9",
+      "ts": "2026-12-22T18:29:47.189Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-mxz1nilr-11",
+      "ts": "2026-12-22T18:29:47.189Z",
+      "type": "ANNOUNCED",
+      "venue_id": "peter-blum",
+      "exhibition_id": "ex-peter-blum-9c1420bf91",
+      "article_id": null,
+      "payload": {
+        "title": "Sonya Clark"
       }
     }
   ]
