@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-27T17:37:50.413Z",
+  "generated_at": "2026-12-28T21:48:52.565Z",
   "window_days": 90,
   "events": [
     {
@@ -14551,6 +14551,171 @@
         "title": "Luminous Color",
         "was": "2026-09-13",
         "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-my7tasvk-1",
+      "ts": "2026-12-28T21:48:52.565Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-my7tasvk-2",
+      "ts": "2026-12-28T21:48:52.565Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-my7tasvk-3",
+      "ts": "2026-12-28T21:48:52.565Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "leslie-lohman",
+      "exhibition_id": "ex-leslie-lohman-62834cfa5a",
+      "article_id": null,
+      "payload": {
+        "title": "Soft Spaces: Sean Desiree and Shikeith",
+        "closes": "2027-01-03"
+      }
+    },
+    {
+      "id": "evt-my7tasvk-4",
+      "ts": "2026-12-28T21:48:52.565Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "leslie-lohman",
+      "exhibition_id": "ex-leslie-lohman-b892259af4",
+      "article_id": null,
+      "payload": {
+        "title": "Shu Lea Cheang: LOVER LOVE",
+        "closes": "2027-01-03"
+      }
+    },
+    {
+      "id": "evt-my7tasvk-5",
+      "ts": "2026-12-28T21:48:52.565Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "leslie-lohman",
+      "exhibition_id": "ex-leslie-lohman-5959ab04dd",
+      "article_id": null,
+      "payload": {
+        "title": "Hortensia Mi Kafchin: Through Different Eyes",
+        "closes": "2027-01-03"
+      }
+    },
+    {
+      "id": "evt-my7tasvk-6",
+      "ts": "2026-12-28T21:48:52.565Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-my7tasvk-7",
+      "ts": "2026-12-28T21:48:52.565Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-my7tasvk-8",
+      "ts": "2026-12-28T21:48:52.565Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-my7tasvl-11",
+      "ts": "2026-12-28T21:48:52.565Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-my7tasvl-13",
+      "ts": "2026-12-28T21:48:52.565Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "new-museum",
+      "exhibition_id": "ex-new-museum-905cbe9629",
+      "article_id": null,
+      "payload": {
+        "title": "Arthur Jafa: I Am Tony",
+        "closes": "2027-01-04"
+      }
+    },
+    {
+      "id": "evt-my7tasvl-14",
+      "ts": "2026-12-28T21:48:52.565Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "new-museum",
+      "exhibition_id": "ex-new-museum-201f8bbd7d",
+      "article_id": null,
+      "payload": {
+        "title": "Paul McCarthy—Holiday Window",
+        "closes": "2027-01-04"
+      }
+    },
+    {
+      "id": "evt-my7tasvl-15",
+      "ts": "2026-12-28T21:48:52.565Z",
+      "type": "CLOSED",
+      "venue_id": "sculpturecenter",
+      "exhibition_id": "ex-sculpturecenter-de12c32f7e",
+      "article_id": null,
+      "payload": {
+        "title": "Aziz Hazara: Coming Home"
+      }
+    },
+    {
+      "id": "evt-my7tasvl-16",
+      "ts": "2026-12-28T21:48:52.565Z",
+      "type": "CLOSED",
+      "venue_id": "sculpturecenter",
+      "exhibition_id": "ex-sculpturecenter-bd908d11f1",
+      "article_id": null,
+      "payload": {
+        "title": "Cevdet Erek: Americas"
+      }
+    },
+    {
+      "id": "evt-my7tasvl-17",
+      "ts": "2026-12-28T21:48:52.565Z",
+      "type": "CLOSED",
+      "venue_id": "sculpturecenter",
+      "exhibition_id": "ex-sculpturecenter-75a4686bd5",
+      "article_id": null,
+      "payload": {
+        "title": "Yining Fei: Feral Sediment"
       }
     }
   ]
