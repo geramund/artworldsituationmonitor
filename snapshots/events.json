@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-30T23:27:28.265Z",
+  "generated_at": "2026-12-31T19:14:15.344Z",
   "window_days": 90,
   "events": [
     {
@@ -14895,6 +14895,100 @@
         "title": "Luminous Color",
         "was": "2026-09-13",
         "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-myby44ih-1",
+      "ts": "2026-12-31T19:14:15.344Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-myby44ih-2",
+      "ts": "2026-12-31T19:14:15.344Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-myby44ih-3",
+      "ts": "2026-12-31T19:14:15.344Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-myby44ih-4",
+      "ts": "2026-12-31T19:14:15.344Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-myby44ih-5",
+      "ts": "2026-12-31T19:14:15.344Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-myby44ih-8",
+      "ts": "2026-12-31T19:14:15.344Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-myby44ih-10",
+      "ts": "2026-12-31T19:14:15.344Z",
+      "type": "CLOSED",
+      "venue_id": "pace-chelsea",
+      "exhibition_id": "ex-pace-chelsea-c72d8ceaf6",
+      "article_id": null,
+      "payload": {
+        "title": "David Byrne"
+      }
+    },
+    {
+      "id": "evt-myby44ii-11",
+      "ts": "2026-12-31T19:14:15.344Z",
+      "type": "ANNOUNCED",
+      "venue_id": "transmitter",
+      "exhibition_id": "ex-transmitter-db3e789dc5",
+      "article_id": null,
+      "payload": {
+        "title": "TRANSMITTER"
       }
     }
   ]
