@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2027-01-01T19:14:12.834Z",
+  "generated_at": "2027-01-02T17:40:40.483Z",
   "window_days": 90,
   "events": [
     {
@@ -15073,6 +15073,126 @@
       "payload": {
         "title": "Erik Lindman",
         "closes": "2027-01-08"
+      }
+    },
+    {
+      "id": "evt-myepn134-1",
+      "ts": "2027-01-02T17:40:40.483Z",
+      "type": "EXTENDED",
+      "venue_id": "brooklyn-museum",
+      "exhibition_id": "ex-brooklyn-museum-8e9b49865c",
+      "article_id": null,
+      "payload": {
+        "title": "Iris van Herpen: Sculpting the Senses",
+        "was": "2026-09-06",
+        "now": "2026-12-06"
+      }
+    },
+    {
+      "id": "evt-myepn134-2",
+      "ts": "2027-01-02T17:40:40.483Z",
+      "type": "CLOSED",
+      "venue_id": "icp",
+      "exhibition_id": "ex-icp-0029fbec9b",
+      "article_id": null,
+      "payload": {
+        "title": "Yves Saint Laurent and Photography"
+      }
+    },
+    {
+      "id": "evt-myepn134-3",
+      "ts": "2027-01-02T17:40:40.483Z",
+      "type": "OPENED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew"
+      }
+    },
+    {
+      "id": "evt-myepn134-4",
+      "ts": "2027-01-02T17:40:40.483Z",
+      "type": "EXTENDED",
+      "venue_id": "metropolitan-museum-of-art",
+      "exhibition_id": "ex-metropolitan-museum-of-art-20c4c23708",
+      "article_id": null,
+      "payload": {
+        "title": "Flip Sides: Seeing Korean Art Anew",
+        "was": "2026-09-27",
+        "now": "2027-05-31"
+      }
+    },
+    {
+      "id": "evt-myepn134-5",
+      "ts": "2027-01-02T17:40:40.483Z",
+      "type": "CLOSED",
+      "venue_id": "moma",
+      "exhibition_id": "ex-moma-9884255168",
+      "article_id": null,
+      "payload": {
+        "title": "Marcel Duchamp"
+      }
+    },
+    {
+      "id": "evt-myepn134-9",
+      "ts": "2027-01-02T17:40:40.483Z",
+      "type": "EXTENDED",
+      "venue_id": "morgan-library",
+      "exhibition_id": "ex-morgan-library-24bce94381",
+      "article_id": null,
+      "payload": {
+        "title": "Luminous Color",
+        "was": "2026-09-13",
+        "now": "2026-11-08"
+      }
+    },
+    {
+      "id": "evt-myepn134-11",
+      "ts": "2027-01-02T17:40:40.483Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "nara-roesler-ny",
+      "exhibition_id": "ex-nara-roesler-ny-73d365c92e",
+      "article_id": null,
+      "payload": {
+        "title": "the other",
+        "closes": "2027-01-09"
+      }
+    },
+    {
+      "id": "evt-myepn134-12",
+      "ts": "2027-01-02T17:40:40.483Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "nara-roesler-ny",
+      "exhibition_id": "ex-nara-roesler-ny-81dadbc7fe",
+      "article_id": null,
+      "payload": {
+        "title": "window",
+        "closes": "2027-01-09"
+      }
+    },
+    {
+      "id": "evt-myepn134-13",
+      "ts": "2027-01-02T17:40:40.483Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "pace-chelsea",
+      "exhibition_id": "ex-pace-chelsea-d66f923945",
+      "article_id": null,
+      "payload": {
+        "title": "The Surrealist Years",
+        "closes": "2027-01-09"
+      }
+    },
+    {
+      "id": "evt-myepn134-14",
+      "ts": "2027-01-02T17:40:40.483Z",
+      "type": "CLOSING_SOON",
+      "venue_id": "parent-company",
+      "exhibition_id": "ex-parent-company-de4f425ba3",
+      "article_id": null,
+      "payload": {
+        "title": "trinket",
+        "closes": "2027-01-09"
       }
     }
   ]
